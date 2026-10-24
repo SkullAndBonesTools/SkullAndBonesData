@@ -35844,5 +35844,13 @@
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-10-19",
         "lastUpdated": "2026-10-19"
+    },
+    "goldspill": {
+        "id": "goldspill",
+        "type": "firework",
+        "season": "crimsonWaters",
+        "obtainable": "loversFestivalContestParticipationReward",
+        "dateAdded": "2026-10-23",
+        "lastUpdated": "2026-10-23"
     }
 }

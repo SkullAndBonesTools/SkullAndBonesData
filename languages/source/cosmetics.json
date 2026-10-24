@@ -24497,6 +24497,12 @@
             "description": {
                 "general": "Every shot carries a curse"
             }
+        },
+        "goldspill": {
+            "name": "Goldspill",
+            "description": {
+                "general": "\"Kept yer eyes on the prize, Captain.\""
+            }
         }
     }
 }
