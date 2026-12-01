@@ -75,5 +75,12 @@
         "startDate": "2026-08-18",
         "endDate": "2026-11-17",
         "color": "#D7262E"
+    },
+    "trialsOfTheAbyss": {
+        "index": 11,
+        "id": "trialsOfTheAbyss",
+        "startDate": "2026-12-08",
+        "endDate": "2027-03-02",
+        "color": "#E0AB2F"
     }
 }
