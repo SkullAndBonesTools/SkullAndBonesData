@@ -34295,13 +34295,14 @@
         "id": "crownOfRuin",
         "type": "shipSkin",
         "ship": "barque",
+        "season": "crimsonWaters",
         "pieces": [],
         "required": {
             "abyssalEssence": 1000
         },
         "obtainable": "williamBlackwoodAbyssalStore",
         "dateAdded": "2026-08-18",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-01"
     },
     "undefeated": {
         "id": "undefeated",
