@@ -760,5 +760,13 @@
         "season": "shatteredSeas",
         "dateAdded": "2026-05-12",
         "lastUpdated": "2026-05-12"
+    },
+    "claimToFameY3S3": {
+        "id": "claimToFameY3S3",
+        "category": "seasonal",
+        "season": "trialsOfTheAbyss",
+        "goal": 200000,
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }
