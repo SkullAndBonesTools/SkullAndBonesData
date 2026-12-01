@@ -48,7 +48,12 @@ export class Cosmetic {
         /**
          * Indicates if some part of the information is not present like this in-game.
          */
-        public readonly inofficial?: InofficialCosmeticType
+        public readonly inofficial?: InofficialCosmeticType,
+        /**
+         * Linked cosmetics or sets that are associated with this cosmetic.
+         * Not to be used for the set of the piece.
+         */
+        public readonly linked?: Array<Cosmetic | Set>
     ) {}
 
     public static fromRawData(rawData: any): Cosmetic {
@@ -99,6 +104,15 @@ export class Cosmetic {
                 obtainable = obtainableItem;
             }
         }
+        const linked = rawData.linked?.flatMap((linkedItem: string) => {
+            if (linkedItem as keyof typeof Sets) {
+                return Sets[linkedItem as keyof typeof Sets];
+            }
+            if (linkedItem as keyof typeof Cosmetics) {
+                return Cosmetics[linkedItem as keyof typeof Cosmetics];
+            }
+            return [];
+        });
         
         return new Cosmetic(
             rawData.id,
@@ -124,7 +138,8 @@ export class Cosmetic {
             rawData.event ? Events[event] : undefined,
             worldEvent ?? undefined,
             rawData.removed ? new Date(rawData.removed) : undefined,
-            rawData.inofficial as InofficialCosmeticType | undefined
+            rawData.inofficial as InofficialCosmeticType | undefined,
+            linked ?? undefined
         );
     }
 
