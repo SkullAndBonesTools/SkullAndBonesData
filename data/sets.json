@@ -1927,5 +1927,9 @@
     "wraithbloom": {
         "id": "wraithbloom",
         "type": "player"
+    },
+    "merryDeadman": {
+        "id": "merryDeadman",
+        "type": "player"
     }
 }

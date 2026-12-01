@@ -24503,6 +24503,132 @@
             "description": {
                 "general": "\"Kept yer eyes on the prize, Captain.\""
             }
+        },
+        "winterglass": {
+            "name": "Winterglass",
+            "description": {
+                "general": "Send a chill through the seas"
+            }
+        },
+        "deadReveller": {
+            "name": "Dead Reveller",
+            "description": {
+                "general": "'Tis the season for plunder"
+            }
+        },
+        "yuletidesGhoul": {
+            "name": "Yuletide's Ghoul",
+            "description": {
+                "general": "\"A gun to the head couldn't stop me cheer."
+            }
+        },
+        "festiveFirwood": {
+            "name": "Festive Firwood",
+            "description": {
+                "general": "Dye these tides red"
+            }
+        },
+        "wintersSpark": {
+            "name": "Winter's Spark",
+            "description": {
+                "general": "Let the cold skies crackle with your glory"
+            }
+        },
+        "winterfall": {
+            "name": "Winterfall",
+            "description": {
+                "general": "As snow falls, so do your foes"
+            }
+        },
+        "sallowSaint": {
+            "name": "Sallow Saint",
+            "description": {
+                "general": "Hallowed chests hide the deepest vices"
+            }
+        },
+        "windsOSpirits": {
+            "name": "Winds o' Spirits",
+            "description": {
+                "general": "Driven by the souls of the dead"
+            }
+        },
+        "jollyReaper": {
+            "name": "Jolly Reaper",
+            "description": {
+                "general": "\"Ho ho ho, and a bottle of rum.\""
+            }
+        },
+        "hollyHavoc": {
+            "name": "Holly Havoc",
+            "description": {
+                "general": "Deck the halls with fire and fear"
+            }
+        },
+        "frostmaw": {
+            "name": "Frostmaw",
+            "description": {
+                "general": "Freeze the seas with terror"
+            }
+        },
+        "luckyTheYuleKitty": {
+            "name": "Lucky the Yule Kitty",
+            "description": {
+                "general": "Make no bones about it. Lucky's a salty Yuletide seadog.. er... cat if I ever saw one"
+            }
+        },
+        "roisterWrap": {
+            "name": "Roister Wrap",
+            "description": {
+                "general": "\"Raise a glass whether ye be restin' or plunderin\""
+            }
+        },
+        "olGreybeard": {
+            "name": "Ol' Greybeard",
+            "description": {
+                "general": "I'm old enough to know better, but I don't give a damn.\""
+            }
+        },
+        "coalEye": {
+            "name": "Coal Eye",
+            "description": {
+                "general": "\"I see more with one eye than most men with two.\""
+            }
+        },
+        "furredFury": {
+            "name": "Furred Fury",
+            "description": {
+                "general": "Warm on the outside. Raging within.\""
+            }
+        },
+        "frostguard": {
+            "name": "Frostguard",
+            "description": {
+                "general": "For hands that deliver more than presents"
+            }
+        },
+        "theGiftWrap": {
+            "name": "The Gift Wrap",
+            "description": {
+                "general": "\"Every kindness comes with strings attached, matey.\""
+            }
+        },
+        "snowdustedStripes": {
+            "name": "Snowdusted Stripes",
+            "description": {
+                "general": "The perfect color for slaughter"
+            }
+        },
+        "icecrackers": {
+            "name": "Icecrackers",
+            "description": {
+                "general": "'Tis a joy to shatter both ice and skulls'"
+            }
+        },
+        "naughtyAndNice": {
+            "name": "Naughty & Nice",
+            "description": {
+                "general": "\"Cross me and ye'll pray for the cold to take ye.\""
+            }
         }
     }
 }

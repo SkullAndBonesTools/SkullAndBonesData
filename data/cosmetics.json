@@ -35853,5 +35853,203 @@
         "obtainable": "loversFestivalContestParticipationReward",
         "dateAdded": "2026-10-23",
         "lastUpdated": "2026-10-23"
+    },
+    "winterglass": {
+        "id": "winterglass",
+        "type": "aura",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "effect": "bossKillReactive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deadReveller": {
+        "id": "deadReveller",
+        "type": "figureHead",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "effect": "emissive",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "yuletidesGhoul": {
+        "id": "yuletidesGhoul",
+        "type": "wheel",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "festiveFirwood": {
+        "id": "festiveFirwood",
+        "type": "hull",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "eventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "wintersSpark": {
+        "id": "wintersSpark",
+        "type": "firework",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "winterfall": {
+        "id": "winterfall",
+        "type": "sailsPattern",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sallowSaint": {
+        "id": "sallowSaint",
+        "type": "nameplate",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "effect": "emissive",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "windsOSpirits": {
+        "id": "windsOSpirits",
+        "type": "sailsColor",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "eventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "jollyReaper": {
+        "id": "jollyReaper",
+        "type": "sailsEmblem",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "hollyHavoc": {
+        "id": "hollyHavoc",
+        "type": "bombardWeaponSkin",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "effect": "emissive",
+        "obtainable": "premiumEventPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "frostmaw": {
+        "id": "frostmaw",
+        "type": "demicannonWeaponSkin",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "effect": "emissive",
+        "obtainable": "premiumEventPass",
+        "linked": ["glacialWonder"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "luckyTheYuleKitty": {
+        "id": "luckyTheYuleKitty",
+        "type": "pet",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": "azuriteLodestoneSaintAnne",
+        "required": {
+            "azuriteGem": 1000
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "roisterWrap": {
+        "id": "roisterWrap",
+        "type": "headwear",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "olGreybeard": {
+        "id": "olGreybeard",
+        "type": "facialHair",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "coalEye": {
+        "id": "coalEye",
+        "type": "faceAccessory",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "furredFury": {
+        "id": "furredFury",
+        "type": "torso",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "frostguard": {
+        "id": "frostguard",
+        "type": "forearm",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "theGiftWrap": {
+        "id": "theGiftWrap",
+        "type": "waist",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "snowdustedStripes": {
+        "id": "snowdustedStripes",
+        "type": "bottom",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "icecrackers": {
+        "id": "icecrackers",
+        "type": "footwear",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "naughtyAndNice": {
+        "id": "naughtyAndNice",
+        "type": "bodyCosmetics",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }
