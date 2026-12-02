@@ -24629,6 +24629,42 @@
             "description": {
                 "general": "\"Cross me and ye'll pray for the cold to take ye.\""
             }
+        },
+        "goldwyrm": {
+            "name": "Goldwyrm",
+            "description": {
+                "general": "\"Gold, stone, bone -- they all crumble under pressure.\""
+            }
+        },
+        "gravesilk": {
+            "name": "Gravesilk",
+            "description": {
+                "general": "The winds whisper of your prowess"
+            }
+        },
+        "bloodyStrings": {
+            "name": "Bloody Strings",
+            "description": {
+                "general": "\"I can play ye like a fiddle, sailor.\""
+            }
+        },
+        "deathsQuartet": {
+            "name": "Death's Quartet",
+            "description": {
+                "general": "\"'Tis the last song you'll ever hear. Savor it.\""
+            }
+        },
+        "dirgeoak": {
+            "name": "Dirge Oak",
+            "description": {
+                "general": "Every creaking plank heralds your foes' end"
+            }
+        },
+        "cryptsong": {
+            "name": "Cryptsong",
+            "description": {
+                "general": "\"A song to lull you to death, Captain?\""
+            }
         }
     }
 }

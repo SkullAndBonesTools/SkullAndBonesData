@@ -10277,16 +10277,18 @@
     "graveNotes": {
         "id": "graveNotes",
         "type": "sailsEmblem",
-        "obtainable": "ubisoftStoreSilverGold",
+        "set": "lastLament",
+        "obtainable": ["ubisoftStore","ubisoftStoreSilverGold"],
         "dateAdded": "2024-05-31",
-        "lastUpdated": "2024-05-31"
+        "lastUpdated": "2026-12-08"
     },
     "chainedMelody": {
         "id": "chainedMelody",
         "type": "sailsPattern",
-        "obtainable": "ubisoftStoreSilverGold",
+        "set": "lastLament",
+        "obtainable": ["ubisoftStore","ubisoftStoreSilverGold"],
         "dateAdded": "2024-05-31",
-        "lastUpdated": "2024-05-31"
+        "lastUpdated": "2026-12-08"
     },
     "rockOn": {
         "id": "rockOn",
@@ -11489,9 +11491,10 @@
     "wheelOfTheSongstress": {
         "id": "wheelOfTheSongstress",
         "type": "wheel",
+        "set": "lastLament",
         "obtainable": "ubisoftStore",
         "dateAdded": "2024-06-04",
-        "lastUpdated": "2024-06-04"
+        "lastUpdated": "2026-12-08"
     },
     "sicklyTouch": {
         "id": "sicklyTouch",
@@ -36049,6 +36052,59 @@
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "goldwyrm": {
+        "id": "goldwyrm",
+        "type": "nameplate",
+        "season": "trialsOfTheAbyss",
+        "set": "dragonblood",
+        "effect": "emissive",
+        "obtainable": [["ubisoftStore","ubisoftStoreSeasonalBoatload"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "gravesilk": {
+        "id": "gravesilk",
+        "type": "sailsColor",
+        "set": "lastLament",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "bloodyStrings": {
+        "id": "bloodyStrings",
+        "type": "figureHead",
+        "set": "lastLament",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deathsQuartet": {
+        "id": "deathsQuartet",
+        "type": "ornaments",
+        "set": "lastLament",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "dirgeoak": {
+        "id": "dirgeoak",
+        "type": "hull",
+        "set": "lastLament",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "cryptsong": {
+        "id": "cryptsong",
+        "type": "nameplate",
+        "set": "lastLament",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
     }

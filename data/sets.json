@@ -1931,5 +1931,29 @@
     "merryDeadman": {
         "id": "merryDeadman",
         "type": "player"
+    },
+    "abyssTemplar": {
+        "id": "abyssTemplar",
+        "type": "ship"
+    },
+    "boneriven": {
+        "id": "boneriven",
+        "type": "ship"
+    },
+    "madMarrow": {
+        "id": "madMarrow",
+        "type": "ship"
+    },
+    "theOrderOfAsh": {
+        "id": "theOrderOfAsh",
+        "type": "ship"
+    },
+    "risenRogue": {
+        "id": "risenRogue",
+        "type": "ship"
+    },
+    "lastLament": {
+        "id": "lastLament",
+        "type": "ship"
     }
 }
