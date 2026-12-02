@@ -1963,5 +1963,21 @@
     "merryDeadmanShip": {
         "id": "merryDeadmanShip",
         "type": "ship"
+    },
+    "theOrderOfAshCaptain": {
+        "id": "theOrderOfAshCaptain",
+        "type": "player"
+    },
+    "abyssTemplarCaptain": {
+        "id": "abyssTemplarCaptain",
+        "type": "player"
+    },
+    "deathless": {
+        "id": "deathless",
+        "type": "player"
+    },
+    "callOfTheHydraCaptain": {
+        "id": "callOfTheHydraCaptain",
+        "type": "player"
     }
 }

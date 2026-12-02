@@ -36453,5 +36453,187 @@
         "obtainable": "premiumPassPurchaseReward",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "drownedVelvet": {
+        "id": "drownedVelvet",
+        "type": "characterSuit",
+        "set": "abyssTemplarCaptain",
+        "pieces": ["faceAccessory","neck","torso","waist","forearm","hand","bottom","footwear"],
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "paleVestment": {
+        "id": "paleVestment",
+        "type": "characterSuit",
+        "set": "abyssTemplarCaptain",
+        "pieces": ["faceAccessory","neck","torso","waist","forearm","hand","bottom","footwear"],
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "mortisBrim": {
+        "id": "mortisBrim",
+        "type": "headwear",
+        "set": "abyssTemplarCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deadCalm": {
+        "id": "deadCalm",
+        "type": "eyeColor",
+        "set": "abyssTemplarCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "tidemarked": {
+        "id": "tidemarked",
+        "type": "bodyCosmetics",
+        "set": "abyssTemplarCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "flamesFiligree": {
+        "id": "flamesFiligree",
+        "type": "characterSuit",
+        "pieces": ["faceAccessory","neck","torso","waist","forearm","hand","bottom","footwear"],
+        "set": "theOrderOfAshCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "piratesPanache": {
+        "id": "piratesPanache",
+        "type": "headwear",
+        "set": "theOrderOfAshCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "bloodlit": {
+        "id": "bloodlit",
+        "type": "eyeColor",
+        "set": "theOrderOfAshCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "cinderbrand": {
+        "id": "cinderbrand",
+        "type": "bodyCosmetics",
+        "set": "theOrderOfAshCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "barnacledBrocade": {
+        "id": "barnacledBrocade",
+        "type": "characterSuit",
+        "pieces": ["faceAccessory","neck","torso","waist","forearm","hand","bottom"],
+        "set": "deathless",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "graveplume": {
+        "id": "graveplume",
+        "type": "headwear",
+        "set": "deathless",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "dreadtread": {
+        "id": "dreadtread",
+        "type": "footwear",
+        "set": "deathless",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "crownOfBrine": {
+        "id": "crownOfBrine",
+        "type": "headwear",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "cobrasGrin": {
+        "id": "cobrasGrin",
+        "type": "faceAccessory",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "vipersSight": {
+        "id": "vipersSight",
+        "type": "eyeColor",
+        "effect": "emissive",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "murkmantle": {
+        "id": "murkmantle",
+        "type": "torso",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deepfang": {
+        "id": "deepfang",
+        "type": "neck",
+        "effect": "emissive",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "coiledClaws": {
+        "id": "coiledClaws",
+        "type": "forearm",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "serpentsLash": {
+        "id": "serpentsLash",
+        "type": "waist",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "scratchyScales": {
+        "id": "scratchyScales",
+        "type": "bottom",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "saltySteps": {
+        "id": "saltySteps",
+        "type": "footwear",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "venomfold": {
+        "id": "venomfold",
+        "type": "bodyCosmetics",
+        "set": "callOfTheHydraCaptain",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

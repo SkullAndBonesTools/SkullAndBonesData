@@ -24905,6 +24905,138 @@
             "description": {
                 "general": "The damage is the decor"
             }
+        },
+        "drownedVelvet": {
+            "name": "Drowned Velvet",
+            "description": {
+                "general": "Well-dressed and well-armed"
+            }
+        },
+        "paleVestment": {
+            "name": "Pale Vestment",
+            "description": {
+                "general": "Execute with finesse"
+            }
+        },
+        "mortisBrim": {
+            "name": "Mortis Brim",
+            "description": {
+                "general": "For a ruler that lasts far beyond the grave"
+            }
+        },
+        "deadCalm": {
+            "name": "Dead Calm",
+            "description": {
+                "general": "\"I've seen the bottom of these seas, and have nothing left to fear.\""
+            }
+        },
+        "tidemarked": {
+            "name": "Tidemarked",
+            "description": {
+                "general": "A little souvenir from the deep"
+            }
+        },
+        "flamesFiligree": {
+            "name": "Flames Filigree",
+            "description": {
+                "general": "Finery forged in fire"
+            }
+        },
+        "piratesPanache": {
+            "name": "Pirate's Panache",
+            "description": {
+                "general": "For the rogue who does as they please"
+            }
+        },
+        "bloodlit": {
+            "name": "Bloodlit",
+            "description": {
+                "general": "Vengeance never dims"
+            }
+        },
+        "cinderbrand": {
+            "name": "Cinderbrand",
+            "description": {
+                "general": "What flame could not consume"
+            }
+        },
+        "barnacledBrocade": {
+            "name": "Barnacled Brocade",
+            "description": {
+                "general": "Decay will never take ye"
+            }
+        },
+        "graveplume": {
+            "name": "Grave Plume",
+            "description": {
+                "general": "Too splendid to perish"
+            }
+        },
+        "dreadtread": {
+            "name": "Dreadtread",
+            "description": {
+                "general": "Even the tides can't sweep you off your feet"
+            }
+        },
+        "crownOfBrine": {
+            "name": "Crown of Brine",
+            "description": {
+                "general": "Forged by the deadly deep"
+            }
+        },
+        "cobrasGrin": {
+            "name": "Cobra's Grin",
+            "description": {
+                "general": "\"At least you'll see a smiling face as you die.\""
+            }
+        },
+        "vipersSight": {
+            "name": "Viper's Sight",
+            "description": {
+                "general": "Spot your prey leagues away"
+            }
+        },
+        "murkmantle": {
+            "name": "Murkmantle",
+            "description": {
+                "general": "As strange and fatal as the abyss"
+            }
+        },
+        "deepfang": {
+            "name": "Deepfang",
+            "description": {
+                "general": "Some things are born to bite"
+            }
+        },
+        "coiledClaws": {
+            "name": "Coiled Claws",
+            "description": {
+                "general": "Scaled and spiked for the best protection"
+            }
+        },
+        "serpentsLash": {
+            "name": "Serpent's Lash",
+            "description": {
+                "general": "\"My grip never loosens, Captain.\""
+            }
+        },
+        "scratchyScales": {
+            "name": "Scratchy Scales",
+            "description": {
+                "general": "\"Comfort's for the landlocked, matey.\""
+            }
+        },
+        "saltySteps": {
+            "name": "Salty Steps",
+            "description": {
+                "general": "Stiff with salt and purpose"
+            }
+        },
+        "venomfold": {
+            "name": "Venomfold",
+            "description": {
+                "general": "Poison's thicker than blood"
+            }
         }
     }
 }
