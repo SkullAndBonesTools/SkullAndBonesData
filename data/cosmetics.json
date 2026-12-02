@@ -35873,6 +35873,7 @@
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
         "effect": "emissive",
+        "set": "merryDeadmanShip",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35882,6 +35883,7 @@
         "type": "wheel",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanShip",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35891,6 +35893,7 @@
         "type": "hull",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanShip",
         "obtainable": "eventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35909,6 +35912,7 @@
         "type": "sailsPattern",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanShip",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35918,6 +35922,7 @@
         "type": "nameplate",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanShip",
         "effect": "emissive",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
@@ -35927,6 +35932,7 @@
         "id": "windsOSpirits",
         "type": "sailsColor",
         "season": "trialsOfTheAbyss",
+        "set": "merryDeadmanShip",
         "event": "azureSolstice",
         "obtainable": "eventPass",
         "dateAdded": "2026-12-08",
@@ -35936,6 +35942,7 @@
         "id": "jollyReaper",
         "type": "sailsEmblem",
         "season": "trialsOfTheAbyss",
+        "set": "merryDeadmanShip",
         "event": "azureSolstice",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",

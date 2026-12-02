@@ -1959,5 +1959,9 @@
     "drownedLegion": {
         "id": "drownedLegion",
         "type": "ship"
+    },
+    "merryDeadmanShip": {
+        "id": "merryDeadmanShip",
+        "type": "ship"
     }
 }
