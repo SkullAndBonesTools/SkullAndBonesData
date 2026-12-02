@@ -36635,5 +36635,233 @@
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "ruinvane": {
+        "id": "ruinvane",
+        "type": "helmDecor",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "devilsGilt": {
+        "id": "devilsGilt",
+        "type": "ornaments",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "tyrantsGaze": {
+        "id": "tyrantsGaze",
+        "type": "crowsNest",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "wingsOfDamnation": {
+        "id": "wingsOfDamnation",
+        "type": "trophy",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "doomseeker": {
+        "id": "doomseeker",
+        "type": "wheel",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "theHellborn": {
+        "id": "theHellborn",
+        "type": "figureHead",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "dominus": {
+        "id": "dominus",
+        "type": "nameplate",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "gildedWrit": {
+        "id": "gildedWrit",
+        "type": "sailsPattern",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "scorchedSkies": {
+        "id": "scorchedSkies",
+        "type": "sailsColor",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "flametide": {
+        "id": "flametide",
+        "type": "hull",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "infernalSeal": {
+        "id": "infernalSeal",
+        "type": "sailsEmblem",
+        "set": "reignOfFlame",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "fiendsFinery": {
+        "id": "fiendsFinery",
+        "type": "torso",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "scorchboot": {
+        "id": "scorchboots",
+        "type": "footwear",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "emperorsCut": {
+        "id": "emperorsCut",
+        "type": "bottom",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "crimsonCravat": {
+        "id": "crimsonCravat",
+        "type": "neck",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "emberbrim": {
+        "id": "emberbrim",
+        "type": "headwear",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "devilsHoop": {
+        "id": "devilsHoop",
+        "type": "faceAccessory",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "goldweaveGauntlets": {
+        "id": "goldweaveGauntlets",
+        "type": "forearm",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "imperialClasp": {
+        "id": "imperialClasp",
+        "type": "waist",
+        "set": "reignOfFlameCaptain",
+        "season": "trialsOfTheAbyss",
+        "required": {
+            "abyssalEssence": 300
+        },
+        "obtainable": "williamBlackwoodAbyssalStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

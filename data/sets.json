@@ -1979,5 +1979,13 @@
     "callOfTheHydraCaptain": {
         "id": "callOfTheHydraCaptain",
         "type": "player"
+    },
+    "reignOfFlame": {
+        "id": "reignOfFlame",
+        "type": "ship"
+    },
+    "reignOfFlameCaptain": {
+        "id": "reignOfFlameCaptain",
+        "type": "player"
     }
 }

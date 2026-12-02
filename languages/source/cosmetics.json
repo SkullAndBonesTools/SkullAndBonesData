@@ -25037,6 +25037,120 @@
             "description": {
                 "general": "Poison's thicker than blood"
             }
+        },
+        "ruinvane": {
+            "name": "Ruin Vane",
+            "description": {
+                "general": "There's places to plunder and souls to seize"
+            }
+        },
+        "devilsGilt": {
+            "name": "Devil's Gilt",
+            "description": {
+                "general": "Gold trims, hell within"
+            }
+        },
+        "tyrantsGaze": {
+            "name": "Tyrant's Gaze",
+            "description": {
+                "general": "Crush your foes before they see you coming"
+            }
+        },
+        "wingsOfDamnation": {
+            "name": "Wings of Damnation",
+            "description": {
+                "general": "\"Welcome to my reign of fire.\""
+            }
+        },
+        "doomseeker": {
+            "name": "Doomseeker",
+            "description": {
+                "general": "Leave wreck and ruin in your wake"
+            }
+        },
+        "theHellborn": {
+            "name": "The Hellborn",
+            "description": {
+                "general": "Raise hell wherever you go"
+            }
+        },
+        "dominus": {
+            "name": "Dominus",
+            "description": {
+                "general": "The seas bend to only one name"
+            }
+        },
+        "gildedWrit": {
+            "name": "Gilded Writ",
+            "description": {
+                "general": "\"My word is law, fool.\""
+            }
+        },
+        "scorchedSkies": {
+            "name": "Scorched Skies",
+            "description": {
+                "general": "Set the horizon afire"
+            }
+        },
+        "flametide": {
+            "name": "Flametide",
+            "description": {
+                "general": "\"Let the fire of your ambition dry the oceans, Captain.\""
+            }
+        },
+        "infernalSeal": {
+            "name": "Infernal Seal",
+            "description": {
+                "general": "\"Kneel... or burn.\""
+            }
+        },
+        "fiendsFinery": {
+            "name": "Fiend's Finery",
+            "description": {
+                "general": "Flaunt the colors of conquest"
+            }
+        },
+        "scorchboot": {
+            "name": "Scorch Boots",
+            "description": {
+                "general": "Fit for crushing and burning"
+            }
+        },
+        "emperorsCut": {
+            "name": "Emperor's Cut",
+            "description": {
+                "general": "Tailored for the throne"
+            }
+        },
+        "crimsonCravat": {
+            "name": "Crimson Cravat",
+            "description": {
+                "general": "Always protect the jugular"
+            }
+        },
+        "emberbrim": {
+            "name": "Emberbrim",
+            "description": {
+                "general": "Let the world burn"
+            }
+        },
+        "devilsHoop": {
+            "name": "Devil's Hoop",
+            "description": {
+                "general": "\"This cycle of bloodshed has no beginning and no end.\""
+            }
+        },
+        "goldweaveGauntlets": {
+            "name": "Goldweave Gauntlets",
+            "description": {
+                "general": "Heavy is the hand that rules"
+            }
+        },
+        "imperialClasp": {
+            "name": "Imperial Clasp",
+            "description": {
+                "general": "\"Buckle under my will.\""
+            }
         }
     }
 }
