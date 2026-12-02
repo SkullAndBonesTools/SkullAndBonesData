@@ -36167,5 +36167,284 @@
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "ritesOfTheRisen": {
+        "id": "ritesOfTheRisen",
+        "type": "shipSkin",
+        "effect": ["emissive","combatReactive"],
+        "pieces": ["figureHead","ornaments","nameplate"],
+        "ship": "corvette",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-08-18",
+        "lastUpdated": "2026-08-18"
+    },
+    "twinReapers": {
+        "id": "twinReapers",
+        "type": "sailsEmblem",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "mortalCoils": {
+        "id": "mortalCoils",
+        "type": "sailsPattern",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sunlessShroud": {
+        "id": "sunlessShroud",
+        "type": "sailsColor",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "onyxsheen": {
+        "id": "onyxsheen",
+        "type": "hull",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "fathomsWatch": {
+        "id": "fathomsWatch",
+        "type": "wheel",
+        "effect": "emissive",
+        "season": "trialsOfTheAbyss",
+        "set": "abyssTemplar",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "burningCrown": {
+        "id": "burningCrown",
+        "type": "sailsEmblem",
+        "effect": "animated",
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "laceOFlame": {
+        "id": "laceOFlame",
+        "type": "sailsPattern",
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "embergale": {
+        "id": "embergale",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "flamebornSovereign": {
+        "id": "flamebornSovereign",
+        "type": "figureHead",
+        "effect": ["emissive","combatReactive"],
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "scorchedAmethyst": {
+        "id": "scorchedAmethyst",
+        "type": "hull",
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ashenEyed": {
+        "id": "ashenEyed",
+        "type": "nameplate",
+        "effect": "emissive",
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "royalPyre": {
+        "id": "royalPyre",
+        "type": "trophy",
+        "effect": ["emissive","combatReactive"],
+        "set": "theOrderOfAsh",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "feralReign": {
+        "id": "feralReign",
+        "type": "sailsEmblem",
+        "set": "madMarrow",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "bonelace": {
+        "id": "bonelace",
+        "type": "sailsPattern",
+        "set": "madMarrow",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "savageSplendor": {
+        "id": "savageSplendor",
+        "type": "sailsColor",
+        "set": "madMarrow",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ravegrain": {
+        "id": "ravegrain",
+        "type": "hull",
+        "set": "madMarrow",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sunkenHosts": {
+        "id": "sunkenHosts",
+        "type": "sailsEmblem",
+        "set": "drownedLegion",
+        "obtainable": "ubisoftStoreFreeClaim",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ghostwash": {
+        "id": "ghostwash",
+        "type": "sailsPattern",
+        "set": "drownedLegion",
+        "obtainable": "ubisoftStoreFreeClaim",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "miasmaWeave": {
+        "id": "miasmaWeave",
+        "type": "sailsColor",
+        "set": "drownedLegion",
+        "effect": "emissive",
+        "obtainable": "ubisoftStoreFreeClaim",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "wrackwood": {
+        "id": "wrackwood",
+        "type": "hull",
+        "set": "drownedLegion",
+        "obtainable": "ubisoftStoreFreeClaim",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "cutthroatsCrest": {
+        "id": "cutthroatsCrest",
+        "type": "sailsEmblem",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "bonescroll": {
+        "id": "bonescroll",
+        "type": "sailsPattern",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "bloodworn": {
+        "id": "bloodworn",
+        "type": "sailsColor",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "theUnburiedBlade": {
+        "id": "theUnburiedBlade",
+        "type": "figureHead",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "roguesVarnish": {
+        "id": "roguesVarnish",
+        "type": "hull",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "maverick": {
+        "id": "maverick",
+        "type": "nameplate",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "deadReckoning": {
+        "id": "deadReckoning",
+        "type": "wheel",
+        "set": "risenRogue",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "piercingGaze": {
+        "id": "piercingGaze",
+        "type": "sailsEmblem",
+        "set": "boneriven",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPassPurchaseReward",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "castOff": {
+        "id": "castOff",
+        "type": "sailsPattern",
+        "set": "boneriven",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPassPurchaseReward",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "windsORuin": {
+        "id": "windsORuin",
+        "type": "sailsColor",
+        "set": "boneriven",
+        "effect": "emissive",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPassPurchaseReward",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "warpitted": {
+        "id": "warpitted",
+        "type": "hull",
+        "set": "boneriven",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPassPurchaseReward",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

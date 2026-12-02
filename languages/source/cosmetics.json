@@ -24713,6 +24713,198 @@
             "description": {
                 "general": "\"Always play the winning hand, matey.\""
             }
+        },
+        "ritesOfTheRisen": {
+            "name": "Rites of the Risen",
+            "description": {
+                "general": "Beyond law, life and death"
+            }
+        },
+        "twinReapers": {
+            "name": "Twin Reapers",
+            "description": {
+                "general": "One deals death, the other binds souls"
+            }
+        },
+        "mortalCoils": {
+            "name": "Mortal Coils",
+            "description": {
+                "general": "\"All men die. Only the worthy survive.\""
+            }
+        },
+        "sunlessShroud": {
+            "name": "Sunless Shroud",
+            "description": {
+                "general": "Born in depths even death fears to tread"
+            }
+        },
+        "onyxsheen": {
+            "name": "Onyx Sheen",
+            "description": {
+                "general": "Polished by dark currents and darker secrets"
+            }
+        },
+        "fathomsWatch": {
+            "name": "Fathoms Watch",
+            "description": {
+                "general": "Nothing escapes the patient tides..."
+            }
+        },
+        "burningCrown": {
+            "name": "Burning Crown",
+            "description": {
+                "general": "\"I didn't steal this crown. I torched the last wearer.\""
+            }
+        },
+        "laceOFlame": {
+            "name": "Lace O' Flame",
+            "description": {
+                "general": "Fire always leaves its mark"
+            }
+        },
+        "embergale": {
+            "name": "Embergale",
+            "description": {
+                "general": "Buffeted by the embers of all you've destroyed"
+            }
+        },
+        "flamebornSovereign": {
+            "name": "Flameborn Sovereign",
+            "description": {
+                "general": "Rule by the twin decrees of fury and fire"
+            }
+        },
+        "scorchedAmethyst": {
+            "name": "Scorched Amethyst",
+            "description": {
+                "general": "Bruised and burnt by battle. Tough as steel."
+            }
+        },
+        "ashenEyed": {
+            "name": "Ashen-Eyed",
+            "description": {
+                "general": "\"I've stared into the fire so long, I've become it.\""
+            }
+        },
+        "royalPyre": {
+            "name": "Royal Pyre",
+            "description": {
+                "general": "\"I light my way with the kings I've burned.\""
+            }
+        },
+        "feralReign": {
+            "name": "Feral Reign",
+            "description": {
+                "general": "\"I follow only the wild tides.\""
+            }
+        },
+        "bonelace": {
+            "name": "Bonelace",
+            "description": {
+                "general": "Sharp enough to cut the cruelest wind"
+            }
+        },
+        "savageSplendor": {
+            "name": "Savage Splendor",
+            "description": {
+                "general": "\"Wave yer lunacy like a bloody flag, matey.\""
+            }
+        },
+        "ravegrain": {
+            "name": "Ravegrain",
+            "description": {
+                "general": "You'd have to be mad to sail these waters..."
+            }
+        },
+        "sunkenHosts": {
+            "name": "Sunken Hosts",
+            "description": {
+                "general": "Through the mist, they emerge"
+            }
+        },
+        "ghostwash": {
+            "name": "Ghostwash",
+            "description": {
+                "general": "Brine and blood make lovely colors"
+            }
+        },
+        "miasmaWeave": {
+            "name": "Miasma Weave",
+            "description": {
+                "general": "The stench of the deep"
+            }
+        },
+        "wrackwood": {
+            "name": "Wrackwood",
+            "description": {
+                "general": "Pried from the hands of the darkest tides"
+            }
+        },
+        "cutthroatsCrest": {
+            "name": "Cutthroat's Crest",
+            "description": {
+                "general": "\"Bad habits die hard. But they make livin' fun.\""
+            }
+        },
+        "bonescroll": {
+            "name": "Bonescroll",
+            "description": {
+                "general": "Every flourish a mark of a raid"
+            }
+        },
+        "bloodworn": {
+            "name": "Bloodworn",
+            "description": {
+                "general": "\"When I get to work, the winds turn red.\""
+            }
+        },
+        "theUnburiedBlade": {
+            "name": "The Unburied Blade",
+            "description": {
+                "general": "\"Nothin' like the crunch of a skull, eh matey?\""
+            }
+        },
+        "roguesVarnish": {
+            "name": "Rogue's Varnish",
+            "description": {
+                "general": "\"Every plank pried from a better ship than yours.\""
+            }
+        },
+        "maverick": {
+            "name": "Maverick",
+            "description": {
+                "general": "No flag. No laws. No equal."
+            }
+        },
+        "deadReckoning": {
+            "name": "Dead Reckoning",
+            "description": {
+                "general": "No charts or stars. Just a nose for silver."
+            }
+        },
+        "piercingGaze": {
+            "name": "Piercing Gaze",
+            "description": {
+                "general": "Some fights become an identity"
+            }
+        },
+        "castOff": {
+            "name": "Cast Off",
+            "description": {
+                "general": "Cut all ties and claim the tides"
+            }
+        },
+        "windsORuin": {
+            "name": "Winds O' Ruin",
+            "description": {
+                "general": "\"The thickest smoke hides the brightest gold, mate.\""
+            }
+        },
+        "warpitted": {
+            "name": "Warpitted",
+            "description": {
+                "general": "The damage is the decor"
+            }
         }
     }
 }

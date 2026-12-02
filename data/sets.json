@@ -1955,5 +1955,9 @@
     "lastLament": {
         "id": "lastLament",
         "type": "ship"
+    },
+    "drownedLegion": {
+        "id": "drownedLegion",
+        "type": "ship"
     }
 }
