@@ -24665,6 +24665,54 @@
             "description": {
                 "general": "\"A song to lull you to death, Captain?\""
             }
+        },
+        "hallowedRuin": {
+            "name": "Hallowed Ruin",
+            "description": {
+                "general": "None escapes your judgement"
+            }
+        },
+        "voidpiercer": {
+            "name": "Voidpiercer",
+            "description": {
+                "general": "Strike from the darkest depths"
+            }
+        },
+        "sermonOfTheDamned": {
+            "name": "Sermon of the Damned",
+            "description": {
+                "general": "Each shot creates a watery grave"
+            }
+        },
+        "flamebound": {
+            "name": "Flamebound",
+            "description": {
+                "general": "Forged in the heat of battle"
+            }
+        },
+        "timesUp": {
+            "name": "Time's Up",
+            "description": {
+                "general": "Countdown to chaos"
+            }
+        },
+        "homeward": {
+            "name": "Homeward",
+            "description": {
+                "general": "Never lose sight of your course"
+            }
+        },
+        "northfinder": {
+            "name": "Northfinder",
+            "description": {
+                "general": "\"Set yer sights on fortune, cully.\""
+            }
+        },
+        "stackedDeck": {
+            "name": "Stacked Deck",
+            "description": {
+                "general": "\"Always play the winning hand, matey.\""
+            }
         }
     }
 }

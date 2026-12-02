@@ -36107,5 +36107,65 @@
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "hallowedRuin": {
+        "id": "hallowedRuin",
+        "type": "culverinWeaponSkin",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "voidpiercer": {
+        "id": "voidpiercer",
+        "type": "ballistaWeaponSkin",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sermonOfTheDamned": {
+        "id": "sermonOfTheDamned",
+        "type": "rocketWeaponSkin",
+        "effect": "emissive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "flamebound": {
+        "id": "flamebound",
+        "type": "aura",
+        "effect": "bossKillReactive",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "timesUp": {
+        "id": "timesUp",
+        "type": "firework",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "homeward": {
+        "id": "homeward",
+        "type": "firework",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "northfinder": {
+        "id": "northfinder",
+        "type": "firework",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "stackedDeck": {
+        "id": "stackedDeck",
+        "type": "firework",
+        "obtainable": "ubisoftStore",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }
