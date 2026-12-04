@@ -1,6 +1,6 @@
 {
   "name": "@skullandbonestools/snbdata",
-  "version": "10.2.0",
+  "version": "11.0.0",
   "description": "Inofficial data package for the Skull and Bones game by Ubisoft.",
   "keywords": [
     "ubisoft",
@@ -29,7 +29,7 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "prepare": "npm run build",
-    "build": "tsc"
+    "build": "node scripts/generate-links.js && tsc"
   },
   "files": [
     "data",
