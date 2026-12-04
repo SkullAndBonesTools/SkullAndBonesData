@@ -3495,8 +3495,7 @@
             "name": "Conflagration",
             "description": {
                 "general": [
-                    "Hits on a target's sails have a 25% chance of instantly applying Ablaze to the target",
-                    "Hits to a weakpoint or the sails of a target that is Ablaze, deal 50% extra damage"
+                    "Hits on a target's sails have a 25% chance of instantly applying Ablaze to the target. Hits to a weakpoint or the sails of a target that is Ablaze, deal 50% extra damage"
                 ]
             }
         },
@@ -3504,9 +3503,7 @@
             "name": "Bail Out",
             "description": {
                 "general": [
-                    "Only affects targets beyond 85m",
-                    "Hitting at least 2 shots in one salvo removes Flooded status from the allied target",
-                    "Successfully removing the Flooded status restores 300% of the repair amount as Hull Health to your own ship"
+                    "Only affects targets beyond 85m. Hitting at least 2 shots in one salvo removes Flooded status from the allied target. Successfully removing the Flooded status restores 300% of the repair amount as Hull Health to your own ship"
                 ]
             }
         },
@@ -3531,6 +3528,22 @@
             "description": {
                 "general": [
                     "12% of damage dealt from this weapon restores Hull Health. If the target is Ablaze, this increases to 35% of damage dealt"
+                ]
+            }
+        },
+        "conquerorsBallad": {
+            "name": "Conqueror's Ballad",
+            "description": {
+                "general": [
+                    "Killing an enemy target triggers a battle cry that applies Victoire on you and allies within 150m for the next 30s. While Victoire is active, the next instance of damage you deal, deals 40% more damage. Victoire can be stacked up to 3 times"
+                ]
+            }
+        },
+        "ironVisage": {
+            "name": "Iron Visage",
+            "description": {
+                "general": [
+                    "Gain a stack of Iron Visage on each hit received while Bracing, up to a total of 3 stacks. When releasing brace, apply the total Braced stacks of Iron Visage to self and allies within 150m for 45s. For Each stack of Iron Visage, ships gain increased Elemental resistances and Armor Rating by 5%. This effect has a 30s cooldown"
                 ]
             }
         }

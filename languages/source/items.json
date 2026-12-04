@@ -3393,6 +3393,18 @@
             "description": {
                 "general": "Start a fire that feeds you. A mortar that restores your Hull Health with every blazing hit."
             }
+        },
+        "warAria": {
+            "name": "War Aria",
+            "description": {
+                "general": "Your foes' dying screams are a glorious chorus. Every enemy felled applies Victoire to you and nearby allies, charging the next strike with devastating force."
+            }
+        },
+        "sinewsOfSteel": {
+            "name": "Sinews of Steel",
+            "description": {
+                "general": "True iron only hardens under blows. Every hit absorbed while Bracing builds Iron Visage, primed to shield you and your allies when you need it most."
+            }
         }
     }
 }
