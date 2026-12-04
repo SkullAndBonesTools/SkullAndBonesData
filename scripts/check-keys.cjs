@@ -1,6 +1,6 @@
 /**
  * Pre-push hook to check for any key related issues.
- * This can be a missing, incorrectly typed or unmatched key in the files.
+ * This can be a missing, incorrectly typed, unmatched or duplicated key in the files.
  * 
  * The script will read the data and translation files, and compare the keys.
  * 
@@ -37,6 +37,17 @@ const translationsObj = readJson(translationPath);
 
 let failed = false;
 console.log(`Checking data and translation for ${filename}...`);
+
+// JSON.parse keeps only the last duplicate, so top-level keys (4-space indented) are counted in the raw text.
+const seenKeys = new Set();
+for (const [, key] of fs.readFileSync(dataPath, 'utf8').matchAll(/^ {4}"([^"]+)"\s*:/gm)) {
+    if (seenKeys.has(key)) {
+        console.error(`Duplicate key "${key}" in ${dataPath}`);
+        failed = true;
+    }
+    seenKeys.add(key);
+}
+
 function getNameFromId(id) {
     const tierMatch = id.match(/(\d+)$/);
     const tier = tierMatch && /^[a-zA-Z]*\d+$/.test(id) 
