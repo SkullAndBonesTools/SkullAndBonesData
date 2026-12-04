@@ -589,6 +589,10 @@
                 "On hitting a Weakpoint, gain Perforate for 10 seconds",
                 "While Perforate is active, projectiles fired from weapons with the Perforate mod pierce through targets, dealing %s-%s% damage up to 3 enemy behind"
             ]
+        },
+        "fusillade": {
+            "name": "Fusillade",
+            "description": "Torpedoes are fired in 3 sequential waves from each salvo, with a short delay between each wave. Each torpedo deals %s-%s% of the original damage, gaining 1% increased damage per 10m travelled past 200m"
         }
     }
 }
