@@ -17545,5 +17545,35 @@
         ],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "deathDealersTable": {
+        "id": "deathDealersTable",
+        "type": "majorFurniture",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "value": 1,
+        "weight": 250,
+        "gearScore": 35,
+        "obtainable": "williamBlackwoodSeasonalItemTrialsOfTheAbyss",
+        "perks": [
+            "deathDealersTable"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "guardiansKnell": {
+        "id": "guardiansKnell",
+        "type": "majorFurniture",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "value": 1,
+        "weight": 250,
+        "gearScore": 35,
+        "obtainable": "smugglerPass",
+        "perks": [
+            "guardiansKnell"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

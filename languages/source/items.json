@@ -3405,6 +3405,18 @@
             "description": {
                 "general": "True iron only hardens under blows. Every hit absorbed while Bracing builds Iron Visage, primed to shield you and your allies when you need it most."
             }
+        },
+        "deathDealersTable": {
+            "name": "Death Dealer's Table",
+            "description": {
+                "general": "A mastermind's workstation and their quest to perfect the Auxiliary weapon. This furniture increases the power of Auxiliary weapons while reducing their reload time."
+            }
+        },
+        "guardiansKnell": {
+            "name": "Guardian's Knell",
+            "description": {
+                "general": "A rallying flag, signaling the enemy's fall and allied victory. Even when their Guard is broken they shall stand stronger than ever."
+            }
         }
     }
 }
