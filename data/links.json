@@ -1,0 +1,14 @@
+{
+    "cosmetics": {
+        "frostmaw": { "cosmetics": ["glacialWonder"] }
+    },
+    "sets": {
+        "reignOfFlame": { "sets": ["reignOfFlameCaptain"] },
+        "callOfTheHydra": { "sets": ["callOfTheHydraCaptain"] },
+        "theOrderOfAsh": { "sets": ["theOrderOfAshCaptain"] },
+        "abyssTemplar": { 
+            "sets": ["abyssTemplarCaptain"],
+            "cosmetics": ["hallowedRuin","voidpiercer","sermonOfTheDamned"]
+        }
+    }
+}

@@ -5,3 +5,4 @@
 
 # build output
 /dist
+/src/generated

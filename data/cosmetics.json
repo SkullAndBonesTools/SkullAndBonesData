@@ -35965,7 +35965,6 @@
         "event": "azureSolstice",
         "effect": "emissive",
         "obtainable": "premiumEventPass",
-        "linked": ["glacialWonder"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
     },
