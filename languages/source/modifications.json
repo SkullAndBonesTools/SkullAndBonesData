@@ -593,6 +593,10 @@
         "fusillade": {
             "name": "Fusillade",
             "description": "Torpedoes are fired in 3 sequential waves from each salvo, with a short delay between each wave. Each torpedo deals %s-%s% of the original damage, gaining 1% increased damage per 10m travelled past 200m"
+        },
+        "judgement": {
+            "name": "Judgement",
+            "description": "Landing 4 consecutive projectile hits on an enemy ship applies Judgement to them. After 5 seconds, Judgement deals %s-%s% Explosive Damage to enemy ships within 200m. 30s cooldown"
         }
     }
 }
