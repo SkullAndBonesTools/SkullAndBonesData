@@ -3482,6 +3482,57 @@
                     "Increases Brace Strength Recovery by 25%"
                 ]
             }
+        },
+        "conductor": {
+            "name": "Conductor",
+            "description": {
+                "general": [
+                    "Increases the build-up rate of Vulnerable status by 40%, plus an additional 1% for every 1% of Electric Damage dealt"
+                ]
+            }
+        },
+        "conflagration": {
+            "name": "Conflagration",
+            "description": {
+                "general": [
+                    "Hits on a target's sails have a 25% chance of instantly applying Ablaze to the target",
+                    "Hits to a weakpoint or the sails of a target that is Ablaze, deal 50% extra damage"
+                ]
+            }
+        },
+        "bailOut": {
+            "name": "Bail Out",
+            "description": {
+                "general": [
+                    "Only affects targets beyond 85m",
+                    "Hitting at least 2 shots in one salvo removes Flooded status from the allied target",
+                    "Successfully removing the Flooded status restores 300% of the repair amount as Hull Health to your own ship"
+                ]
+            }
+        },
+        "allyHoming": {
+            "name": "Ally Homing",
+            "description": {
+                "general": [
+                    "Projectiles home in on allied targets"
+                ]
+            }
+        },
+        "kingbreaker": {
+            "name": "Kingbreaker",
+            "description": {
+                "general": [
+                    "Hitting at least 2 torpedoes from 100m or more away has a 50% chance to trigger an Explosion on the target ship dealing 40% of the weapon's damage as Explosive Damage"
+                ]
+            }
+        },
+        "infernalMending": {
+            "name": "Infernal Mending",
+            "description": {
+                "general": [
+                    "12% of damage dealt from this weapon restores Hull Health. If the target is Ablaze, this increases to 35% of damage dealt"
+                ]
+            }
         }
     }
 }

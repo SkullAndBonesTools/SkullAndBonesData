@@ -17370,5 +17370,130 @@
         "weight": 100,
         "dateAdded": "2026-09-15",
         "lastUpdated": "2026-09-15"
+    },
+    "thunderstrike": {
+        "id": "thunderstrike",
+        "type": "culverin",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1394,
+        "rateOfFire": 150,
+        "reloadSpeed": 6000,
+        "optimalRange": 600,
+        "projectileSpeed": 210,
+        "perks": [
+            "conductor",
+            "electric2"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "skyBlazer": {
+        "id": "skyBlazer",
+        "type": "longGun",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "warEffortReward",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 2255,
+        "rateOfFire": 600,
+        "reloadSpeed": 7200,
+        "optimalRange": 1000,
+        "projectileSpeed": 350,
+        "required": {},
+        "perks": [
+            "conflagration",
+            "tearing3",
+            "burning1"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "tidemender": {
+        "id": "tidemender",
+        "type": "torpedo",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "warEffortReward",
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1435,
+        "rateOfFire": 0,
+        "reloadSpeed": 4500,
+        "optimalRange": 675,
+        "projectileSpeed": 75,
+        "perks": [
+            "bailOut",
+            "allyHoming",
+            "repair2"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "regicide": {
+        "id": "regicide",
+        "type": "torpedo",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "event": "azureSolstice",
+        "obtainable": [
+            "azuriteLodestoneSaintAnne",
+            "adeptAzureStrongbox",
+            "eventPass",
+            "ascendedRegicideChest",
+            "ascendedAzureSolsticeEventCache"
+        ],
+        "value": 1,
+        "weight": 500,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 1845,
+        "rateOfFire": 0,
+        "reloadSpeed": 6000,
+        "optimalRange": 675,
+        "projectileSpeed": 45,
+        "perks": [
+            "kingbreaker",
+            "arming",
+            "combustion3"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "soulReaver": {
+        "id": "soulReaver",
+        "type": "mortar",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "williamBlackwoodSeasonalItemTrialsOfTheAbyss",
+        "value": 1,
+        "weight": 1000,
+        "gearScore": 91,
+        "projectilesPerShot": 1,
+        "damagePerShot": 10660,
+        "rateOfFire": 0,
+        "reloadSpeed": 20000,
+        "optimalRange": 600,
+        "timeToTarget": 5750,
+        "blastRadius": 50,
+        "required": {},
+        "perks": [
+            "infernalMending",
+            "burning3",
+            "blast",
+            "noDefaultCrit"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

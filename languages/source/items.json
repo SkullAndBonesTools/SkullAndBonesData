@@ -3363,6 +3363,36 @@
             "description": {
                 "general": "An opulent chest which may contain cosmetics that are part of the Jackdaw Set."
             }
+        },
+        "thunderstrike": {
+            "name": "Thunderstrike",
+            "description": {
+                "general": "Every hit from this culverin builds Vulnerable status, leaving targets open to devastation from all sides. Don't just strike -- annihilate."
+            }
+        },
+        "skyBlazer": {
+            "name": "Sky Blazer",
+            "description": {
+                "general": "A long gun that targets enemy sails, growing deadlier as the flames take hold. Set the horizon on fire and watch the world burn."
+            }
+        },
+        "tidemender": {
+            "name": "Tidemender",
+            "description": {
+                "general": "A support torpedo that seeks out allied ships, removes their Flooded status and restores your own Hull Health in return. A true rising tide that lifts all ships."
+            }
+        },
+        "regicide": {
+            "name": "Regicide",
+            "description": {
+                "general": "A torpedo engineered to shatter large ships from afar. Crowns sink fastest, after all."
+            }
+        },
+        "soulReaver": {
+            "name": "Soul Reaver",
+            "description": {
+                "general": "Start a fire that feeds you. A mortar that restores your Hull Health with every blazing hit."
+            }
         }
     }
 }
