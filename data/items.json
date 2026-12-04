@@ -14043,7 +14043,6 @@
         "blueprint": "smugglerPassPinnacleStore",
         "obtainable": [
             "smugglerPass",
-            "smugglerPassPinnacleStore",
             "maelstromCannonStrongbox"
         ],
         "value": 1,
@@ -14069,7 +14068,7 @@
             "silver": 3300
         },
         "dateAdded": "2025-07-15",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-08"
     },
     "ashbreaker": {
         "id": "ashbreaker",
@@ -15041,12 +15040,12 @@
             "electric": 0,
             "toxic": 0
         },
-        "obtainable": "smugglerPass",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
         "perks": [
             "windcaller"
         ],
         "dateAdded": "2025-10-21",
-        "lastUpdated": "2025-10-21"
+        "lastUpdated": "2026-12-08"
     },
     "sumuSunder": {
         "id": "sumuSunder",
@@ -15127,12 +15126,12 @@
         "value": 1,
         "weight": 250,
         "gearScore": 35,
-        "obtainable": "smugglerPass",
+        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
         "perks": [
             "siphonFurnace"
         ],
         "dateAdded": "2025-10-21",
-        "lastUpdated": "2025-10-21"
+        "lastUpdated": "2026-12-08"
     },
     "causticSpallStation": {
         "id": "causticSpallStation",
@@ -16520,7 +16519,7 @@
         "type": "culverin",
         "rarity": "epic",
         "season": "shatteredSeas",
-        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "obtainable": "smugglerPass",
         "value": 1,
         "weight": 500,
         "gearScore": 91,
@@ -16535,7 +16534,7 @@
             "piercing3"
         ],
         "dateAdded": "2026-05-12",
-        "lastUpdated": "2026-05-12"
+        "lastUpdated": "2026-12-08"
     },
     "atmasToll": {
         "id": "atmasToll",
@@ -16950,7 +16949,7 @@
         "type": "culverin",
         "rarity": "epic",
         "season": "crimsonWaters",
-        "obtainable": ["smugglerPass","smugglerPassPinnacleStore"],
+        "obtainable": "smugglerPass",
         "value": 1,
         "weight": 500,
         "gearScore": 91,
@@ -16966,7 +16965,7 @@
             "combustion1"
         ],
         "dateAdded": "2026-08-18",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-08"
     },
     "drowningHellion": {
         "id": "drowningHellion",
@@ -17589,5 +17588,47 @@
         ],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
-    }
+    },
+    "teulingsArmorChest2": {
+        "id": "teulingsArmorChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 3
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "teulingsFurnitureChest2": {
+        "id": "teulingsFurnitureChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 3
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "teulingsWeaponChest2": {
+        "id": "teulingsWeaponChest2",
+        "rarity": "epic",
+        "season": "crimsonWaters",
+        "type": "chest",
+        "value": 1,
+        "weight": 100,
+        "obtainable": "smugglerPassPinnacleStore",
+        "required": {
+            "smugglersMark": 4
+        },
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
 }
