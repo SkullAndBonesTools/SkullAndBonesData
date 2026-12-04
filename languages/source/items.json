@@ -3417,6 +3417,12 @@
             "description": {
                 "general": "A rallying flag, signaling the enemy's fall and allied victory. Even when their Guard is broken they shall stand stronger than ever."
             }
+        },
+        "hippoNugget": {
+            "name": "Hippo Nugget",
+            "description": {
+                "general": "A crispy nugget expertly shaped into an adorable hippo. Almost too cute to eat... almost."
+            }
         }
     }
 }

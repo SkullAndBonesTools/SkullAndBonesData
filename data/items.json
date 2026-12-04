@@ -17575,5 +17575,19 @@
         ],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "hippoNugget": {
+        "id": "hippoNugget",
+        "type": "consumable",
+        "rarity": "epic",
+        "season": "trialsOfTheAbyss",
+        "weight": 10,
+        "buffDuration": 1800,
+        "required": {},
+        "perks": [
+            "hippoNugget"
+        ],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

@@ -3562,6 +3562,15 @@
                     "Increase Shield and Repair Amount received by and applied by 10%"
                 ]
             }
+        },
+        "hippoNugget": {
+            "description": {
+                "general": [
+                    "Reduces Trim Crew Stamina Consumption when trimming sails by 20%",
+                    "Increases Stamina Regen by 30%",
+                    "-5% Reload Time"
+                ]
+            }
         }
     }
 }
