@@ -17469,8 +17469,8 @@
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
     },
-    "soulReaver": {
-        "id": "soulReaver",
+    "soulReaverMortar": {
+        "id": "soulReaverMortar",
         "type": "mortar",
         "rarity": "epic",
         "season": "trialsOfTheAbyss",

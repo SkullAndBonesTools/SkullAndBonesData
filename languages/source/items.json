@@ -3391,7 +3391,7 @@
                 "general": "A torpedo engineered to shatter large ships from afar. Crowns sink fastest, after all."
             }
         },
-        "soulReaver": {
+        "soulReaverMortar": {
             "name": "Soul Reaver",
             "description": {
                 "general": "Start a fire that feeds you. A mortar that restores your Hull Health with every blazing hit."
