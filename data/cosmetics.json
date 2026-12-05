@@ -36862,5 +36862,29 @@
         "obtainable": "williamBlackwoodAbyssalStore",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "sunlitFronds": {
+        "id": "sunlitFronds",
+        "type": "sailsColor",
+        "season": "trialsOfTheAbyss",
+        "set": "cocosBounty",
+        "required": {
+            "coconut": 500
+        },
+        "obtainable": [["entrepreneurHardheadJoe","outpostGrandeFalaise"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "scarredHusk": {
+        "id": "scarredHusk",
+        "type": "hull",
+        "season": "trialsOfTheAbyss",
+        "set": "cocosBounty",
+        "required": {
+            "coconut": 500
+        },
+        "obtainable": [["entrepreneurHardheadJoe","outpostGrandeFalaise"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

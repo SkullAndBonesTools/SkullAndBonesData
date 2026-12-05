@@ -9,6 +9,7 @@
         "abyssTemplar": { 
             "sets": ["abyssTemplarCaptain"],
             "cosmetics": ["hallowedRuin","voidpiercer","sermonOfTheDamned"]
-        }
+        },
+        "cocosBounty": { "cosmetics": ["nutty"] }
     }
 }

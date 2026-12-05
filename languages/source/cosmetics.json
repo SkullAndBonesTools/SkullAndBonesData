@@ -25151,6 +25151,18 @@
             "description": {
                 "general": "\"Buckle under my will.\""
             }
+        },
+        "sunlitFronds": {
+            "name": "Sunlit Fronds",
+            "description": {
+                "general": "Fortune sails with ye, Captain"
+            }
+        },
+        "scarredHusk": {
+            "name": "Scarred Husk",
+            "description": {
+                "general": "The sea marks its own"
+            }
         }
     }
 }

@@ -1987,5 +1987,9 @@
     "reignOfFlameCaptain": {
         "id": "reignOfFlameCaptain",
         "type": "player"
+    },
+    "cocosBounty": {
+        "id": "cocosBounty",
+        "type": "ship"
     }
 }
