@@ -1991,5 +1991,21 @@
     "cocosBounty": {
         "id": "cocosBounty",
         "type": "ship"
+    },
+    "bladesAndBounties": {
+        "id": "bladesAndBounties",
+        "type": "ship"
+    },
+    "unleashedDemon": {
+        "id": "unleashedDemon",
+        "type": "ship"
+    },
+    "smugglersCreed": {
+        "id": "smugglersCreed",
+        "type": "ship"
+    },
+    "laughingTide": {
+        "id": "laughingTide",
+        "type": "ship"
     }
 }

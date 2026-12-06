@@ -488,6 +488,7 @@
         "risenRogue": "Risen Rogue Set",
         "lastLament": "Last Lament Set",
         "drownedLegion": "Drowned Legion Set",
+        "merryDeadman": "Merry Deadman Set",
         "merryDeadmanShip": "Merry Deadman Set",
         "theOrderOfAshCaptain": "The Order of Ash Captain Set",
         "abyssTemplarCaptain": "Abyss Templar Captain Set",
@@ -495,6 +496,10 @@
         "callOfTheHydraCaptain": "Call of the Hydra Captain Set",
         "reignOfFlame": "Reign of Flame Set",
         "reignOfFlameCaptain": "Reign of Flame Captain Set",
-        "cocosBounty": "Coco's Bounty Set"
+        "cocosBounty": "Coco's Bounty Set",
+        "bladesAndBounties": "Blades and Bounties Set",
+        "unleashedDemon": "Unleashed Demon Set",
+        "smugglersCreed": "Smuggler's Creed Set",
+        "laughingTide": "Laughing Tide Set"
     }
 }

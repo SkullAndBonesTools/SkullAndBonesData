@@ -25163,6 +25163,168 @@
             "description": {
                 "general": "The sea marks its own"
             }
+        },
+        "hellbreak": {
+            "name": "Hellbreak",
+            "description": {
+                "general": "This beast is loose and burning bright"
+            }
+        },
+        "dreadplate": {
+            "name": "Dreadplate",
+            "description": {
+                "general": "\"May yer foes shatter upon ye, Captain.\""
+            }
+        },
+        "peggyPaws": {
+            "name": "Peggy Paws",
+            "description": {
+                "general": "The meanest thing to clatter on these decks"
+            }
+        },
+        "fetterless": {
+            "name": "Fetterless",
+            "description": {
+                "general": "Fly no flag but your own"
+            }
+        },
+        "ironReprisal": {
+            "name": "Iron Reprisal",
+            "description": {
+                "general": "Break free and break 'em"
+            }
+        },
+        "summonedFury": {
+            "name": "Summoned Fury",
+            "description": {
+                "general": "You only fight when the spoils are worthwhile"
+            }
+        },
+        "tasteForPower": {
+            "name": "Taste for Power",
+            "description": {
+                "general": "You have tasted opulence and want nothing less"
+            }
+        },
+        "nightsMandate": {
+            "name": "Night's Mandate",
+            "description": {
+                "general": "They skulk in the shadows, and so do you"
+            }
+        },
+        "echoReaper": {
+            "name": "Echo Reaper",
+            "description": {
+                "general": "Their last words are but a hum in your thoughts"
+            }
+        },
+        "rageUnbound": {
+            "name": "Rage Unbound",
+            "description": {
+                "general": "\"Let yer demons play, Captain.\""
+            }
+        },
+        "hellsRoar": {
+            "name": "Hell's Roar",
+            "description": {
+                "general": "Hear it and pray"
+            }
+        },
+        "chainBreaker": {
+            "name": "Chain Breaker",
+            "description": {
+                "general": "Seize the most coveted fortune -- freedom"
+            }
+        },
+        "shacklesAfire": {
+            "name": "Shackles Afire",
+            "description": {
+                "general": "Melt every link to forge your destiny"
+            }
+        },
+        "devilsSpin": {
+            "name": "Devil's Spin",
+            "description": {
+                "general": "\"Wherever ye sail , I'll be waitin\""
+            }
+        },
+        "rustplate": {
+            "name": "Rustplate",
+            "description": {
+                "general": "Every scratch feeds your fury"
+            }
+        },
+        "wrathspun": {
+            "name": "Wrathspun",
+            "description": {
+                "general": "Like the winds, show no mercy"
+            }
+        },
+        "roguesShield": {
+            "name": "Rogue's Shield",
+            "description": {
+                "general": "\"Looks official, don't it?\""
+            }
+        },
+        "stolenLacquer": {
+            "name": "Stolen Lacquer",
+            "description": {
+                "general": "\"Can't make a fortune being honest, matey.\""
+            }
+        },
+        "gustsOFortune": {
+            "name": "Gusts O' Fortune",
+            "description": {
+                "general": "Fast enough to outsail the law"
+            }
+        },
+        "falseHerald": {
+            "name": "False Herald",
+            "description": {
+                "general": "\"Every flag tells a story. Doesn't have to be true.\""
+            }
+        },
+        "neptunesCurse": {
+            "name": "Neptune's Curse",
+            "description": {
+                "general": "Beware the wrath of the tideborn"
+            }
+        },
+        "theScarredTitan": {
+            "name": "The Scarred Titan",
+            "description": {
+                "general": "Each wound will be repaid a hundredfold"
+            }
+        },
+        "sunlitDeep": {
+            "name": "Sunlit Deep",
+            "description": {
+                "general": "Fair winds and fine fortunes await"
+            }
+        },
+        "gallant": {
+            "name": "Gallant",
+            "description": {
+                "general": "The seas echo with your laughter"
+            }
+        },
+        "seafoamStitch": {
+            "name": "Seafoam Stitch",
+            "description": {
+                "general": "At one with the ocean"
+            }
+        },
+        "saltblades": {
+            "name": "Saltblades",
+            "description": {
+                "general": "Sharpened by both brine and sun"
+            }
+        },
+        "eyeOfTheOcean": {
+            "name": "Eye of the Ocean",
+            "description": {
+                "general": "Every turn guided by the abyss itself"
+            }
         }
     }
 }

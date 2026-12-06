@@ -36886,5 +36886,249 @@
         "obtainable": [["entrepreneurHardheadJoe","outpostGrandeFalaise"]],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "hellbreak": {
+        "id": "hellbreak",
+        "type": "firework",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "smugglerPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "dreadplate": {
+        "id": "dreadplate",
+        "type": "armorSKin",
+        "effect": "emissive",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "peggyPaws": {
+        "id": "peggyPaws",
+        "type": "pet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "fetterless": {
+        "id": "fetterless",
+        "type": "aura",
+        "effect": "bossKillReactive",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ironReprisal": {
+        "id": "ironReprisal",
+        "type": "springloaderWeaponSkin",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "summonedFury": {
+        "id": "summonedFury",
+        "type": "sailsEmblem",
+        "set": "bladesAndBounties",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "tasteForPower": {
+        "id": "tasteForPower",
+        "type": "hull",
+        "set": "bladesAndBounties",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "nightsMandate": {
+        "id": "nightsMandate",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "bladesAndBounties",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "echoReaper": {
+        "id": "echoReaper",
+        "type": "sailsPattern",
+        "set": "bladesAndBounties",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "rageUnbound": {
+        "id": "rageUnbound",
+        "type": "sailsEmblem",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "hellsRoar": {
+        "id": "hellsRoar",
+        "type": "figureHead",
+        "effect": ["emissive","combatReactive"],
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "chainBreaker": {
+        "id": "chainBreaker",
+        "type": "nameplate",
+        "effect": "emissive",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "shacklesAfire": {
+        "id": "shacklesAfire",
+        "type": "sailsPattern",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "devilsSpin": {
+        "id": "devilsSpin",
+        "type": "wheel",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "rustplate": {
+        "id": "rustplate",
+        "type": "hull",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "wrathspun": {
+        "id": "wrathspun",
+        "type": "sailsColor",
+        "set": "unleashedDemon",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "roguesShield": {
+        "id": "roguesShield",
+        "type": "sailsEmblem",
+        "set": "smugglersCreed",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "smugglerPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "stolenLacquer": {
+        "id": "stolenLacquer",
+        "type": "hull",
+        "set": "smugglersCreed",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "smugglerPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "gustsOFortune": {
+        "id": "gustsOFortune",
+        "type": "sailsColor",
+        "set": "smugglersCreed",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "smugglerPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "falseHerald": {
+        "id": "falseHerald",
+        "type": "sailsPattern",
+        "set": "smugglersCreed",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "smugglerPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "neptunesCurse": {
+        "id": "neptunesCurse",
+        "type": "sailsEmblem",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "theScarredTitan": {
+        "id": "theScarredTitan",
+        "type": "figureHead",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "sunlitDeep": {
+        "id": "sunlitDeep",
+        "type": "hull",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "gallant": {
+        "id": "gallant",
+        "type": "nameplate",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "seafoamStitch": {
+        "id": "seafoamStitch",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "saltblades": {
+        "id": "saltblades",
+        "type": "sailsPattern",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "eyeOfTheOcean": {
+        "id": "eyeOfTheOcean",
+        "type": "wheel",
+        "set": "laughingTide",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }
