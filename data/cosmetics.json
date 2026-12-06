@@ -36906,7 +36906,7 @@
     },
     "dreadplate": {
         "id": "dreadplate",
-        "type": "armorSKin",
+        "type": "armorSkin",
         "effect": "emissive",
         "season": "trialsOfTheAbyss",
         "obtainable": "premiumPass",
