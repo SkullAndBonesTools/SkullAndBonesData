@@ -1,15 +1,20 @@
 {
     "cosmetics": {
-        "frostmaw": { "cosmetics": ["glacialWonder"] }
+        "frostmaw": { "cosmetics": ["glacialWonder"] },
+        "dreadplate": { "sets": ["dreadnought"] }
     },
     "sets": {
         "reignOfFlame": { "sets": ["reignOfFlameCaptain"] },
         "callOfTheHydra": { "sets": ["callOfTheHydraCaptain"] },
         "theOrderOfAsh": { "sets": ["theOrderOfAshCaptain"] },
+        "unleashedDemon": { "sets": ["unleashedDemonCaptain"] },
+        "laughingTide": { "sets": ["laughingTideCaptain"] },
+        "merryDeadman": { "sets": ["merryDeadmanCaptain"] },
         "abyssTemplar": { 
             "sets": ["abyssTemplarCaptain"],
             "cosmetics": ["hallowedRuin","voidpiercer","sermonOfTheDamned"]
         },
-        "cocosBounty": { "cosmetics": ["nutty"] }
+        "cocosBounty": { "cosmetics": ["nutty"] },
+        "risenRogue": { "sets": ["libertine"] }
     }
 }
