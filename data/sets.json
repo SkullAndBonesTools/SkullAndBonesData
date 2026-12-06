@@ -1930,7 +1930,7 @@
     },
     "merryDeadman": {
         "id": "merryDeadman",
-        "type": "player"
+        "type": "ship"
     },
     "abyssTemplar": {
         "id": "abyssTemplar",
@@ -1960,9 +1960,9 @@
         "id": "drownedLegion",
         "type": "ship"
     },
-    "merryDeadmanShip": {
-        "id": "merryDeadmanShip",
-        "type": "ship"
+    "merryDeadmanCaptain": {
+        "id": "merryDeadmanCaptain",
+        "type": "player"
     },
     "theOrderOfAshCaptain": {
         "id": "theOrderOfAshCaptain",

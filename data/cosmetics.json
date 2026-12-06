@@ -35873,7 +35873,7 @@
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
         "effect": "emissive",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35883,7 +35883,7 @@
         "type": "wheel",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35893,7 +35893,7 @@
         "type": "hull",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "obtainable": "eventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35912,7 +35912,7 @@
         "type": "sailsPattern",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35922,7 +35922,7 @@
         "type": "nameplate",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "effect": "emissive",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
@@ -35932,7 +35932,7 @@
         "id": "windsOSpirits",
         "type": "sailsColor",
         "season": "trialsOfTheAbyss",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "event": "azureSolstice",
         "obtainable": "eventPass",
         "dateAdded": "2026-12-08",
@@ -35942,7 +35942,7 @@
         "id": "jollyReaper",
         "type": "sailsEmblem",
         "season": "trialsOfTheAbyss",
-        "set": "merryDeadmanShip",
+        "set": "merryDeadman",
         "event": "azureSolstice",
         "obtainable": "premiumEventPass",
         "dateAdded": "2026-12-08",
@@ -35985,6 +35985,7 @@
         "type": "headwear",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -35994,6 +35995,7 @@
         "type": "facialHair",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36003,6 +36005,7 @@
         "type": "faceAccessory",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36012,6 +36015,7 @@
         "type": "torso",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36021,6 +36025,7 @@
         "type": "forearm",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36030,6 +36035,7 @@
         "type": "waist",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36039,6 +36045,7 @@
         "type": "bottom",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36048,6 +36055,7 @@
         "type": "footwear",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
@@ -36057,6 +36065,7 @@
         "type": "bodyCosmetics",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
+        "set": "merryDeadmanCaptain",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
