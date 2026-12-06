@@ -25325,6 +25325,114 @@
             "description": {
                 "general": "Every turn guided by the abyss itself"
             }
+        },
+        "swashbuckle": {
+            "name": "Swashbuckle",
+            "description": {
+                "general": "\"The only thing keeping this rogue together.\""
+            }
+        },
+        "plunderbands": {
+            "name": "Plunderbands",
+            "description": {
+                "general": "\"Reel 'em in and sink 'em good.\""
+            }
+        },
+        "seafarersCharms": {
+            "name": "Seafarer's Charms",
+            "description": {
+                "general": "Won at sea and worn with pride"
+            }
+        },
+        "blazingFeathers": {
+            "name": "Blazing Feathers",
+            "description": {
+                "general": "Subtletly's for cowards"
+            }
+        },
+        "corsairsStrands": {
+            "name": "Corsair's Strands",
+            "description": {
+                "general": "A story behind every bead"
+            }
+        },
+        "loosePassage": {
+            "name": "Loose Passage",
+            "description": {
+                "general": "Freedom and swagger in equal measure"
+            }
+        },
+        "portscuffer": {
+            "name": "Portscuffer",
+            "description": {
+                "general": "Worn in. Never worn out."
+            }
+        },
+        "driftersCoat": {
+            "name": "Drifter's Coat",
+            "description": {
+                "general": "\"Borrowed\" from the finest tailer in the ocean"
+            }
+        },
+        "wavecurl": {
+            "name": "Wavecurl",
+            "description": {
+                "general": "\"Fortune's made one trinket at a time, mate.\""
+            }
+        },
+        "cinchOChains": {
+            "name": "Cinch O' Chains",
+            "description": {
+                "general": "\"Keeps me trousers up and me enemies nervous.\""
+            }
+        },
+        "spikewrap": {
+            "name": "Spikewrap",
+            "description": {
+                "general": "\"Wound tight enough to cut off feeling. Perfect.\""
+            }
+        },
+        "warpatch": {
+            "name": "Warpatch",
+            "description": {
+                "general": "\"Lost my eye, won the fight.\""
+            }
+        },
+        "ironKnuckles": {
+            "name": "Iron Knuckles",
+            "description": {
+                "general": "Great for knocking teeth out"
+            }
+        },
+        "hothead": {
+            "name": "Hothead",
+            "description": {
+                "general": "Keeps the rage in. Mostly."
+            }
+        },
+        "gildwings": {
+            "name": "Gildwings",
+            "description": {
+                "general": "\"Keep yer fortune close to yer chest, Captain.\""
+            }
+        },
+        "buckledown": {
+            "name": "Buckledown",
+            "description": {
+                "general": "Never know when you'll need spare steel to swing"
+            }
+        },
+        "skulltreader": {
+            "name": "Skulltreader",
+            "description": {
+                "general": "Smash first. Question never."
+            }
+        },
+        "studblazer": {
+            "name": "Studblazer",
+            "description": {
+                "general": "Dress for destruction"
+            }
         }
     }
 }

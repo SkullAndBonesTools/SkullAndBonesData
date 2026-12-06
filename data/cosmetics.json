@@ -37139,5 +37139,167 @@
         "obtainable": "premiumPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "swashbuckle": {
+        "id": "swashbuckle",
+        "type": "waist",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "plunderbands": {
+        "id": "plunderbands",
+        "type": "forearm",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "seafarersCharms": {
+        "id": "seafarersCharms",
+        "type": "faceAccessory",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "blazingFeathers": {
+        "id": "blazingFeathers",
+        "type": "headwear",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "corsairsStrands": {
+        "id": "corsairsStrands",
+        "type": "neck",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "loosePassage": {
+        "id": "loosePassage",
+        "type": "bottom",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "portscuffer": {
+        "id": "portscuffer",
+        "type": "footwear",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "driftersCoat": {
+        "id": "driftersCoat",
+        "type": "torso",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "wavecurl": {
+        "id": "wavecurl",
+        "type": "facialHair",
+        "set": "laughingTideCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "cinchOChains": {
+        "id": "cinchOChains",
+        "type": "waist",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "spikewrap": {
+        "id": "spikewrap",
+        "type": "forearm",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "warpatch": {
+        "id": "warpatch",
+        "type": "faceAccessory",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ironKnuckles": {
+        "id": "ironKnuckles",
+        "type": "hand",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "hothead": {
+        "id": "hothead",
+        "type": "headwear",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "gildwings": {
+        "id": "gildwings",
+        "type": "neck",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "buckledown": {
+        "id": "buckledown",
+        "type": "bottom",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "skulltreader": {
+        "id": "skulltreader",
+        "type": "footwear",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "studblazer": {
+        "id": "studblazer",
+        "type": "torso",
+        "set": "unleashedDemonCaptain",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "premiumPass",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

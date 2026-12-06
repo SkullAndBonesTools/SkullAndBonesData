@@ -2007,5 +2007,13 @@
     "laughingTide": {
         "id": "laughingTide",
         "type": "ship"
+    },
+    "laughingTideCaptain": {
+        "id": "laughingTideCaptain",
+        "type": "player"
+    },
+    "unleashedDemonCaptain": {
+        "id": "unleashedDemonCaptain",
+        "type": "player"
     }
 }
