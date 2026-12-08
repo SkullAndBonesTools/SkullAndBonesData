@@ -54,6 +54,11 @@
             "name": "Blutrote Gewässer",
             "shortName": "J3S2",
             "fullName": "J3S2 - Blutrote Gewässer"
+        },
+        "trialsOfTheAbyss": {
+            "name": "Trials of the Abyss",
+            "shortName": "Y3S3",
+            "fullName": "Y3S3 - Trials of the Abyss"
         }
     }
 }

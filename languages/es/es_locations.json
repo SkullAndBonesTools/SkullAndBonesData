@@ -47,6 +47,7 @@
         "theHelmSeasonEyeOfTheBeast": "Is/was purchasable in the Helm (Yanita, Houma) during {{eyeOfTheBeast}}",
         "theHelmSeasonShatteredSeas": "Is/was purchasable in the Helm (Yanita, Houma) during {{shatteredSeas}}",
         "theHelmSeasonCrimsonWaters": "Is/was purchasable in the Helm (Yanita, Houma) during {{crimsonWaters}}",
+        "theHelmSeasonTrialsOfTheAbyss": "Is/was purchasable in the Helm (Yanita, Houma) during {{trialsOfTheAbyss}}",
         "theHelmEvent": "Es/eraAdquiriblee en el Mando (Yanita, Houma) en esa temporada",
         "outpostLostCityOfPrei": "Puesto Ciudad Perdida de Prei",
         "outpostReturnFleetBight": "Puesto Ensenada de la Flota de Retorno",
@@ -166,6 +167,7 @@
         "williamBlackwoodRotatingStoreEyeOfTheBeast": "Is/was purchasable at William Blackwood's rotating store during {{eyeOfTheBeast}}",
         "williamBlackwoodRotatingStoreShatteredSeas": "Is/was purchasable at William Blackwood's rotating store during {{shatteredSeas}}",
         "williamBlackwoodRotatingStoreCrimsonWaters": "Is/was purchasable at William Blackwood's rotating store during {{crimsonWaters}}",
+        "williamBlackwoodRotatingStoreTrialsOfTheAbyss": "Is/was purchasable at William Blackwood's rotating store during {{trialsOfTheAbyss}}",
         "ungwanaConvoyTreasureChest": "Posible aparición de un cofre del tesoro de Ungwana (obtenido al derrotar a los barcos de un convoy mercante de Ungwana).",
         "rempahConvoyTreasureChest": "Posible caída de Rempah Cofre del Tesoro (obtenido al derrotar a los buques de un convoy mercante Rempah)",
         "faraConvoyTreasureChest": "Posible aparición de un cofre del tesoro de Fara (se obtiene al derrotar a los barcos de un convoy mercante de Fara).",
@@ -204,6 +206,7 @@
         "williamBlackwoodSeasonalItemEyeOfTheBeast": "Is/was purchasable as seasonal item in William Blackwood's store during {{eyeOfTheBeast}}",
         "williamBlackwoodSeasonalItemShatteredSeas": "Is/was purchasable as seasonal item in William Blackwood's store during {{shatteredSeas}}",
         "williamBlackwoodSeasonalItemCrimsonWaters": "Is/was purchasable as seasonal item in William Blackwood's store during {{crimsonWaters}}",
+        "williamBlackwoodSeasonalItemTrialsOfTheAbyss": "Is/was purchasable as seasonal item in William Blackwood's store during {{trialsOfTheAbyss}}",
         "corruptCompagnieOfficerOutpost": "Oficial de la Compagnie corrupto en varios puestos avanzados",
         "corruptDmcOfficerOutpost": "Oficial de la CMH corrupto en varios puestos avanzados",
         "ungwanaMerchantOutpost": "Comerciante Ungwana en varios puestos avanzados",
@@ -268,6 +271,7 @@
         "emberWarRewardWonTerritory4": "Reward for winning four territories in the Ember War with the aligned faction",
         "emberWarRewardWonTerritory7": "Reward for winning seven territories in the Ember War with the aligned faction",
         "emberWarRewardWonTerritory11": "Reward for winning eleven territories in the Ember War with the aligned faction",
+        "warEffortReward": "Reward for contributing War Assets to the seasons faction war",
         "twitchDropSpammals": "Time-limited twitch drop during a livestream from Spammals",
         "unboundReaperReward": "Obtained when defeating the Unbound Reaper",
         "dropDuringMythicLaPesteEncounter": "Possible drop from La Peste's reinforcements during the Mythic La Peste encounter",
@@ -370,6 +374,8 @@
         "galleonPhotomodeContestReward": "Reward for the top 10 community-voted submissions of the Galleon Photomode Contest",
         "twitchDropRequiemOfTheLostY3S2": "Twitch Drop for the Requiem of the Lost event in {{crimsonWaters}}",
         "twitchDropPlatinumGodGames": "Time-limited twitch drop during a livestream from Platinum God Games",
-        "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77"
+        "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77",
+        "loversFestivalContestParticipationReward": "Reward for participating in the Lovers Festival Screenshot Contest",
+        "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store"
     }
 }

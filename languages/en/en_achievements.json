@@ -279,6 +279,10 @@
         "shatteredSeas": {
             "name": "Shattered Seas",
             "description": "Complete the Kraken, The Drowning Plague (Mythic La Peste) and The Great Shadow (Mythic Vikram Rajan) world events."
+        },
+        "claimToFameY3S3": {
+            "name": "Claim to Fame (Y3S3)",
+            "description": "Gain %s Infamy in Year 3 Season 3 through in-game activities"
         }
     }
 }

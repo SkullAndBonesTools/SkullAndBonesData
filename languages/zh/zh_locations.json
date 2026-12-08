@@ -47,6 +47,7 @@
         "theHelmSeasonEyeOfTheBeast": "Is/was purchasable in the Helm (Yanita, Houma) during {{eyeOfTheBeast}}",
         "theHelmSeasonShatteredSeas": "Is/was purchasable in the Helm (Yanita, Houma) during {{shatteredSeas}}",
         "theHelmSeasonCrimsonWaters": "Is/was purchasable in the Helm (Yanita, Houma) during {{crimsonWaters}}",
+        "theHelmSeasonTrialsOfTheAbyss": "Is/was purchasable in the Helm (Yanita, Houma) during {{trialsOfTheAbyss}}",
         "theHelmEvent": "可在该活动期间于海舵社（亚妮塔，霍马）处购买",
         "outpostLostCityOfPrei": "失落之城菩雷",
         "outpostReturnFleetBight": "回航海湾",
@@ -166,6 +167,7 @@
         "williamBlackwoodRotatingStoreEyeOfTheBeast": "Is/was purchasable at William Blackwood's rotating store during {{eyeOfTheBeast}}",
         "williamBlackwoodRotatingStoreShatteredSeas": "Is/was purchasable at William Blackwood's rotating store during {{shatteredSeas}}",
         "williamBlackwoodRotatingStoreCrimsonWaters": "Is/was purchasable at William Blackwood's rotating store during {{crimsonWaters}}",
+        "williamBlackwoodRotatingStoreTrialsOfTheAbyss": "Is/was purchasable at William Blackwood's rotating store during {{trialsOfTheAbyss}}",
         "ungwanaConvoyTreasureChest": "Ungwana宝箱的可能掉落物（通过击败Ungwana商队中的船只获得）",
         "rempahConvoyTreasureChest": "香料宝箱的可能掉落物（通过击败香料商队中的船只获得）",
         "faraConvoyTreasureChest": "法拉宝箱的可能掉落物（通过击败法拉商队中的船只获得）",
@@ -204,6 +206,7 @@
         "williamBlackwoodSeasonalItemEyeOfTheBeast": "Is/was purchasable as seasonal item in William Blackwood's store during {{eyeOfTheBeast}}",
         "williamBlackwoodSeasonalItemShatteredSeas": "Is/was purchasable as seasonal item in William Blackwood's store during {{shatteredSeas}}",
         "williamBlackwoodSeasonalItemCrimsonWaters": "Is/was purchasable as seasonal item in William Blackwood's store during {{crimsonWaters}}",
+        "williamBlackwoodSeasonalItemTrialsOfTheAbyss": "Is/was purchasable as seasonal item in William Blackwood's store during {{trialsOfTheAbyss}}",
         "corruptCompagnieOfficerOutpost": "多个前哨站的腐败商会官员",
         "corruptDmcOfficerOutpost": "多个前哨站的腐败DMC官员",
         "ungwanaMerchantOutpost": "多个前哨站的Ungwana商人",
@@ -268,6 +271,7 @@
         "emberWarRewardWonTerritory4": "Reward for winning four territories in the Ember War with the aligned faction",
         "emberWarRewardWonTerritory7": "Reward for winning seven territories in the Ember War with the aligned faction",
         "emberWarRewardWonTerritory11": "Reward for winning eleven territories in the Ember War with the aligned faction",
+        "warEffortReward": "Reward for contributing War Assets to the seasons faction war",
         "twitchDropSpammals": "Time-limited twitch drop during a livestream from Spammals",
         "unboundReaperReward": "Obtained when defeating the Unbound Reaper",
         "dropDuringMythicLaPesteEncounter": "Possible drop from La Peste's reinforcements during the Mythic La Peste encounter",
@@ -370,6 +374,8 @@
         "galleonPhotomodeContestReward": "Reward for the top 10 community-voted submissions of the Galleon Photomode Contest",
         "twitchDropRequiemOfTheLostY3S2": "Twitch Drop for the Requiem of the Lost event in {{crimsonWaters}}",
         "twitchDropPlatinumGodGames": "Time-limited twitch drop during a livestream from Platinum God Games",
-        "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77"
+        "twitchDropSupereloy77": "Time-limited twitch drop during a livestream from Supereloy77",
+        "loversFestivalContestParticipationReward": "Reward for participating in the Lovers Festival Screenshot Contest",
+        "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store"
     }
 }

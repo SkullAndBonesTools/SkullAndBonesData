@@ -47,6 +47,7 @@
         "theHelmSeasonEyeOfTheBeast": "Ist/war im Ruder (Yanita, Houma) während {{eyeOfTheBeast}} käuflich",
         "theHelmSeasonShatteredSeas": "Ist/war im Ruder (Yanita, Houma) während {{shatteredSeas}} käuflich",
         "theHelmSeasonCrimsonWaters": "Ist/war im Ruder (Yanita, Houma) während {{crimsonWaters}} käuflich",
+        "theHelmSeasonTrialsOfTheAbyss": "Is/was purchasable in the Helm (Yanita, Houma) during {{trialsOfTheAbyss}}",
         "theHelmEvent": "Ist/war kaufbar beim Ruder (Yanita, Houma) während des Events",
         "outpostLostCityOfPrei": "Außenposten Prei, die verlorene Stadt",
         "outpostReturnFleetBight": "Außenposten Bucht der Rückkehrerflotte",
@@ -166,6 +167,7 @@
         "williamBlackwoodRotatingStoreEyeOfTheBeast": "Ist/war während {{eyeOfTheBeast}} in William Blackwoods zeitlich begrenztem Geschäft erhältlich",
         "williamBlackwoodRotatingStoreShatteredSeas": "Ist/war während {{shatteredSeas}} in William Blackwoods zeitlich begrenztem Geschäft erhältlich",
         "williamBlackwoodRotatingStoreCrimsonWaters": "Ist/war während {{crimsonWaters}} in William Blackwoods zeitlich begrenztem Geschäft erhältlich",
+        "williamBlackwoodRotatingStoreTrialsOfTheAbyss": "Is/was purchasable at William Blackwood's rotating store during {{trialsOfTheAbyss}}",
         "ungwanaConvoyTreasureChest": "Mögliche Belohnung aus Ungwana Schatzkiste (erhalten beim Versenken eines Schiffes aus einem Ungwana Händlerkonvoi)",
         "rempahConvoyTreasureChest": "Mögliche Belohnung aus Rempah Schatzkiste (erhalten beim Versenken eines Schiffes aus einem Rempah Händlerkonvoi)",
         "faraConvoyTreasureChest": "Mögliche Belohnung aus Fara Schatzkiste (erhalten beim Versenken eines Schiffes aus einem Fara Händlerkonvoi)",
@@ -204,6 +206,7 @@
         "williamBlackwoodSeasonalItemEyeOfTheBeast": "Ist/war während {{eyeOfTheBeast}} als saisonaler Gegenstand in William Blackwoods Geschäft erhältlich",
         "williamBlackwoodSeasonalItemShatteredSeas": "Ist/war während {{shatteredSeas}} als saisonaler Gegenstand in William Blackwoods Geschäft erhältlich",
         "williamBlackwoodSeasonalItemCrimsonWaters": "Ist/war während {{crimsonWaters}} als saisonaler Gegenstand in William Blackwoods Geschäft erhältlich",
+        "williamBlackwoodSeasonalItemTrialsOfTheAbyss": "Is/was purchasable as seasonal item in William Blackwood's store during {{trialsOfTheAbyss}}",
         "corruptCompagnieOfficerOutpost": "Korrupter Offizier der Compagnie",
         "corruptDmcOfficerOutpost": "Korrupter Offizier der NHG",
         "ungwanaMerchantOutpost": "Ungwanischer Händler bei verschiedenen Außenposten",
@@ -268,6 +271,7 @@
         "emberWarRewardWonTerritory4": "Belohnung für das Erobern von vier Gebieten im Glutkrieg mit der zugehörigen Fraktion",
         "emberWarRewardWonTerritory7": "Belohnung für das Erobern von sieben Gebieten im Glutkrieg mit der zugehörigen Fraktion",
         "emberWarRewardWonTerritory11": "Belohnung für das Erobern von elf Gebieten im Glutkrieg mit der zugehörigen Fraktion",
+        "warEffortReward": "Reward for contributing War Assets to the seasons faction war",
         "twitchDropSpammals": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Spammals",
         "unboundReaperReward": "Erhalten beim Versenken des Ungebundenen Schnitters",
         "dropDuringMythicLaPesteEncounter": "Mögliche Belohnung von La Pestes Verstärkungen während der mythischen La Peste-Begegnung",
@@ -370,6 +374,8 @@
         "galleonPhotomodeContestReward": "Belohnung für einer der Top 10 Plätze im Galleon Photomode Contest (abgestimmt durch die Community)",
         "twitchDropRequiemOfTheLostY3S2": "Twitch Drop während des Requiem der Verlorenen Events in {{crimsonWaters}}",
         "twitchDropPlatinumGodGames": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Platinum God Games",
-        "twitchDropSupereloy77": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Supereloy77"
+        "twitchDropSupereloy77": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Supereloy77",
+        "loversFestivalContestParticipationReward": "Reward for participating in the Lovers Festival Screenshot Contest",
+        "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store"
     }
 }

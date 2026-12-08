@@ -22407,43 +22407,43 @@
         "raidersScar": {
             "name": "Raider's Scar",
             "description": {
-                "general": ""
+                "general": "Don't tame the wild, rule it"
             }
         },
         "windriderSP": {
             "name": "Windrider",
             "description": {
-                "general": ""
+                "general": "Harness the wind and strike in the storm"
             }
         },
         "bloodiedCanopy": {
             "name": "Bloodied Canopy",
             "description": {
-                "general": ""
+                "general": "\"Every sail drips a warning...\""
             }
         },
         "clawsOfConquest": {
             "name": "Claws of Conquest",
             "description": {
-                "general": ""
+                "general": "In the wild, only claw and cunning thrive"
             }
         },
         "emeraldWildbark": {
             "name": "Emerald Wildbark",
             "description": {
-                "general": ""
+                "general": "\"The patient claw swipes all, matey.\""
             }
         },
         "stormHowler": {
             "name": "Storm Howler",
             "description": {
-                "general": ""
+                "general": "The sea belongs to the wild"
             }
         },
         "nightStalker": {
             "name": "Night Stalker",
             "description": {
-                "general": ""
+                "general": "\"I smell fear in the wind.\""
             }
         },
         "warBellow": {
@@ -24496,6 +24496,942 @@
             "name": "Knochenplünderer",
             "description": {
                 "general": "Jeder Schuss bringt einen Fluch."
+            }
+        },
+        "goldspill": {
+            "name": "Goldspill",
+            "description": {
+                "general": "\"Kept yer eyes on the prize, Captain.\""
+            }
+        },
+        "winterglass": {
+            "name": "Winterglass",
+            "description": {
+                "general": "Send a chill through the seas"
+            }
+        },
+        "deadReveller": {
+            "name": "Dead Reveller",
+            "description": {
+                "general": "'Tis the season for plunder"
+            }
+        },
+        "yuletidesGhoul": {
+            "name": "Yuletide's Ghoul",
+            "description": {
+                "general": "\"A gun to the head couldn't stop me cheer."
+            }
+        },
+        "festiveFirwood": {
+            "name": "Festive Firwood",
+            "description": {
+                "general": "Dye these tides red"
+            }
+        },
+        "wintersSpark": {
+            "name": "Winter's Spark",
+            "description": {
+                "general": "Let the cold skies crackle with your glory"
+            }
+        },
+        "winterfall": {
+            "name": "Winterfall",
+            "description": {
+                "general": "As snow falls, so do your foes"
+            }
+        },
+        "sallowSaint": {
+            "name": "Sallow Saint",
+            "description": {
+                "general": "Hallowed chests hide the deepest vices"
+            }
+        },
+        "windsOSpirits": {
+            "name": "Winds o' Spirits",
+            "description": {
+                "general": "Driven by the souls of the dead"
+            }
+        },
+        "jollyReaper": {
+            "name": "Jolly Reaper",
+            "description": {
+                "general": "\"Ho ho ho, and a bottle of rum.\""
+            }
+        },
+        "hollyHavoc": {
+            "name": "Holly Havoc",
+            "description": {
+                "general": "Deck the halls with fire and fear"
+            }
+        },
+        "frostmaw": {
+            "name": "Frostmaw",
+            "description": {
+                "general": "Freeze the seas with terror"
+            }
+        },
+        "luckyTheYuleKitty": {
+            "name": "Lucky the Yule Kitty",
+            "description": {
+                "general": "Make no bones about it. Lucky's a salty Yuletide seadog.. er... cat if I ever saw one"
+            }
+        },
+        "roisterWrap": {
+            "name": "Roister Wrap",
+            "description": {
+                "general": "\"Raise a glass whether ye be restin' or plunderin\""
+            }
+        },
+        "olGreybeard": {
+            "name": "Ol' Greybeard",
+            "description": {
+                "general": "I'm old enough to know better, but I don't give a damn.\""
+            }
+        },
+        "coalEye": {
+            "name": "Coal Eye",
+            "description": {
+                "general": "\"I see more with one eye than most men with two.\""
+            }
+        },
+        "furredFury": {
+            "name": "Furred Fury",
+            "description": {
+                "general": "Warm on the outside. Raging within.\""
+            }
+        },
+        "frostguard": {
+            "name": "Frostguard",
+            "description": {
+                "general": "For hands that deliver more than presents"
+            }
+        },
+        "theGiftWrap": {
+            "name": "The Gift Wrap",
+            "description": {
+                "general": "\"Every kindness comes with strings attached, matey.\""
+            }
+        },
+        "snowdustedStripes": {
+            "name": "Snowdusted Stripes",
+            "description": {
+                "general": "The perfect color for slaughter"
+            }
+        },
+        "icecrackers": {
+            "name": "Icecrackers",
+            "description": {
+                "general": "'Tis a joy to shatter both ice and skulls'"
+            }
+        },
+        "naughtyAndNice": {
+            "name": "Naughty & Nice",
+            "description": {
+                "general": "\"Cross me and ye'll pray for the cold to take ye.\""
+            }
+        },
+        "goldwyrm": {
+            "name": "Goldwyrm",
+            "description": {
+                "general": "\"Gold, stone, bone -- they all crumble under pressure.\""
+            }
+        },
+        "gravesilk": {
+            "name": "Gravesilk",
+            "description": {
+                "general": "The winds whisper of your prowess"
+            }
+        },
+        "bloodyStrings": {
+            "name": "Bloody Strings",
+            "description": {
+                "general": "\"I can play ye like a fiddle, sailor.\""
+            }
+        },
+        "deathsQuartet": {
+            "name": "Death's Quartet",
+            "description": {
+                "general": "\"'Tis the last song you'll ever hear. Savor it.\""
+            }
+        },
+        "dirgeoak": {
+            "name": "Dirge Oak",
+            "description": {
+                "general": "Every creaking plank heralds your foes' end"
+            }
+        },
+        "cryptsong": {
+            "name": "Cryptsong",
+            "description": {
+                "general": "\"A song to lull you to death, Captain?\""
+            }
+        },
+        "hallowedRuin": {
+            "name": "Hallowed Ruin",
+            "description": {
+                "general": "None escapes your judgement"
+            }
+        },
+        "voidpiercer": {
+            "name": "Voidpiercer",
+            "description": {
+                "general": "Strike from the darkest depths"
+            }
+        },
+        "sermonOfTheDamned": {
+            "name": "Sermon of the Damned",
+            "description": {
+                "general": "Each shot creates a watery grave"
+            }
+        },
+        "flamebound": {
+            "name": "Flamebound",
+            "description": {
+                "general": "Forged in the heat of battle"
+            }
+        },
+        "timesUp": {
+            "name": "Time's Up",
+            "description": {
+                "general": "Countdown to chaos"
+            }
+        },
+        "homeward": {
+            "name": "Homeward",
+            "description": {
+                "general": "Never lose sight of your course"
+            }
+        },
+        "northfinder": {
+            "name": "Northfinder",
+            "description": {
+                "general": "\"Set yer sights on fortune, cully.\""
+            }
+        },
+        "stackedDeck": {
+            "name": "Stacked Deck",
+            "description": {
+                "general": "\"Always play the winning hand, matey.\""
+            }
+        },
+        "ritesOfTheRisen": {
+            "name": "Rites of the Risen",
+            "description": {
+                "general": "Beyond law, life and death"
+            }
+        },
+        "twinReapers": {
+            "name": "Twin Reapers",
+            "description": {
+                "general": "One deals death, the other binds souls"
+            }
+        },
+        "mortalCoils": {
+            "name": "Mortal Coils",
+            "description": {
+                "general": "\"All men die. Only the worthy survive.\""
+            }
+        },
+        "sunlessShroud": {
+            "name": "Sunless Shroud",
+            "description": {
+                "general": "Born in depths even death fears to tread"
+            }
+        },
+        "onyxsheen": {
+            "name": "Onyx Sheen",
+            "description": {
+                "general": "Polished by dark currents and darker secrets"
+            }
+        },
+        "fathomsWatch": {
+            "name": "Fathoms Watch",
+            "description": {
+                "general": "Nothing escapes the patient tides..."
+            }
+        },
+        "burningCrown": {
+            "name": "Burning Crown",
+            "description": {
+                "general": "\"I didn't steal this crown. I torched the last wearer.\""
+            }
+        },
+        "laceOFlame": {
+            "name": "Lace O' Flame",
+            "description": {
+                "general": "Fire always leaves its mark"
+            }
+        },
+        "embergale": {
+            "name": "Embergale",
+            "description": {
+                "general": "Buffeted by the embers of all you've destroyed"
+            }
+        },
+        "flamebornSovereign": {
+            "name": "Flameborn Sovereign",
+            "description": {
+                "general": "Rule by the twin decrees of fury and fire"
+            }
+        },
+        "scorchedAmethyst": {
+            "name": "Scorched Amethyst",
+            "description": {
+                "general": "Bruised and burnt by battle. Tough as steel."
+            }
+        },
+        "ashenEyed": {
+            "name": "Ashen-Eyed",
+            "description": {
+                "general": "\"I've stared into the fire so long, I've become it.\""
+            }
+        },
+        "royalPyre": {
+            "name": "Royal Pyre",
+            "description": {
+                "general": "\"I light my way with the kings I've burned.\""
+            }
+        },
+        "feralReign": {
+            "name": "Feral Reign",
+            "description": {
+                "general": "\"I follow only the wild tides.\""
+            }
+        },
+        "bonelace": {
+            "name": "Bonelace",
+            "description": {
+                "general": "Sharp enough to cut the cruelest wind"
+            }
+        },
+        "savageSplendor": {
+            "name": "Savage Splendor",
+            "description": {
+                "general": "\"Wave yer lunacy like a bloody flag, matey.\""
+            }
+        },
+        "ravegrain": {
+            "name": "Ravegrain",
+            "description": {
+                "general": "You'd have to be mad to sail these waters..."
+            }
+        },
+        "sunkenHosts": {
+            "name": "Sunken Hosts",
+            "description": {
+                "general": "Through the mist, they emerge"
+            }
+        },
+        "ghostwash": {
+            "name": "Ghostwash",
+            "description": {
+                "general": "Brine and blood make lovely colors"
+            }
+        },
+        "miasmaWeave": {
+            "name": "Miasma Weave",
+            "description": {
+                "general": "The stench of the deep"
+            }
+        },
+        "wrackwood": {
+            "name": "Wrackwood",
+            "description": {
+                "general": "Pried from the hands of the darkest tides"
+            }
+        },
+        "cutthroatsCrest": {
+            "name": "Cutthroat's Crest",
+            "description": {
+                "general": "\"Bad habits die hard. But they make livin' fun.\""
+            }
+        },
+        "bonescroll": {
+            "name": "Bonescroll",
+            "description": {
+                "general": "Every flourish a mark of a raid"
+            }
+        },
+        "bloodworn": {
+            "name": "Bloodworn",
+            "description": {
+                "general": "\"When I get to work, the winds turn red.\""
+            }
+        },
+        "theUnburiedBlade": {
+            "name": "The Unburied Blade",
+            "description": {
+                "general": "\"Nothin' like the crunch of a skull, eh matey?\""
+            }
+        },
+        "roguesVarnish": {
+            "name": "Rogue's Varnish",
+            "description": {
+                "general": "\"Every plank pried from a better ship than yours.\""
+            }
+        },
+        "maverick": {
+            "name": "Maverick",
+            "description": {
+                "general": "No flag. No laws. No equal."
+            }
+        },
+        "deadReckoning": {
+            "name": "Dead Reckoning",
+            "description": {
+                "general": "No charts or stars. Just a nose for silver."
+            }
+        },
+        "piercingGaze": {
+            "name": "Piercing Gaze",
+            "description": {
+                "general": "Some fights become an identity"
+            }
+        },
+        "castOff": {
+            "name": "Cast Off",
+            "description": {
+                "general": "Cut all ties and claim the tides"
+            }
+        },
+        "windsORuin": {
+            "name": "Winds O' Ruin",
+            "description": {
+                "general": "\"The thickest smoke hides the brightest gold, mate.\""
+            }
+        },
+        "warpitted": {
+            "name": "Warpitted",
+            "description": {
+                "general": "The damage is the decor"
+            }
+        },
+        "drownedVelvet": {
+            "name": "Drowned Velvet",
+            "description": {
+                "general": "Well-dressed and well-armed"
+            }
+        },
+        "paleVestment": {
+            "name": "Pale Vestment",
+            "description": {
+                "general": "Execute with finesse"
+            }
+        },
+        "mortisBrim": {
+            "name": "Mortis Brim",
+            "description": {
+                "general": "For a ruler that lasts far beyond the grave"
+            }
+        },
+        "deadCalm": {
+            "name": "Dead Calm",
+            "description": {
+                "general": "\"I've seen the bottom of these seas, and have nothing left to fear.\""
+            }
+        },
+        "tidemarked": {
+            "name": "Tidemarked",
+            "description": {
+                "general": "A little souvenir from the deep"
+            }
+        },
+        "flamesFiligree": {
+            "name": "Flames Filigree",
+            "description": {
+                "general": "Finery forged in fire"
+            }
+        },
+        "piratesPanache": {
+            "name": "Pirate's Panache",
+            "description": {
+                "general": "For the rogue who does as they please"
+            }
+        },
+        "bloodlit": {
+            "name": "Bloodlit",
+            "description": {
+                "general": "Vengeance never dims"
+            }
+        },
+        "cinderbrand": {
+            "name": "Cinderbrand",
+            "description": {
+                "general": "What flame could not consume"
+            }
+        },
+        "barnacledBrocade": {
+            "name": "Barnacled Brocade",
+            "description": {
+                "general": "Decay will never take ye"
+            }
+        },
+        "graveplume": {
+            "name": "Grave Plume",
+            "description": {
+                "general": "Too splendid to perish"
+            }
+        },
+        "dreadtread": {
+            "name": "Dreadtread",
+            "description": {
+                "general": "Even the tides can't sweep you off your feet"
+            }
+        },
+        "crownOfBrine": {
+            "name": "Crown of Brine",
+            "description": {
+                "general": "Forged by the deadly deep"
+            }
+        },
+        "cobrasGrin": {
+            "name": "Cobra's Grin",
+            "description": {
+                "general": "\"At least you'll see a smiling face as you die.\""
+            }
+        },
+        "vipersSight": {
+            "name": "Viper's Sight",
+            "description": {
+                "general": "Spot your prey leagues away"
+            }
+        },
+        "murkmantle": {
+            "name": "Murkmantle",
+            "description": {
+                "general": "As strange and fatal as the abyss"
+            }
+        },
+        "deepfang": {
+            "name": "Deepfang",
+            "description": {
+                "general": "Some things are born to bite"
+            }
+        },
+        "coiledClaws": {
+            "name": "Coiled Claws",
+            "description": {
+                "general": "Scaled and spiked for the best protection"
+            }
+        },
+        "serpentsLash": {
+            "name": "Serpent's Lash",
+            "description": {
+                "general": "\"My grip never loosens, Captain.\""
+            }
+        },
+        "scratchyScales": {
+            "name": "Scratchy Scales",
+            "description": {
+                "general": "\"Comfort's for the landlocked, matey.\""
+            }
+        },
+        "saltySteps": {
+            "name": "Salty Steps",
+            "description": {
+                "general": "Stiff with salt and purpose"
+            }
+        },
+        "venomfold": {
+            "name": "Venomfold",
+            "description": {
+                "general": "Poison's thicker than blood"
+            }
+        },
+        "ruinvane": {
+            "name": "Ruin Vane",
+            "description": {
+                "general": "There's places to plunder and souls to seize"
+            }
+        },
+        "devilsGilt": {
+            "name": "Devil's Gilt",
+            "description": {
+                "general": "Gold trims, hell within"
+            }
+        },
+        "tyrantsGaze": {
+            "name": "Tyrant's Gaze",
+            "description": {
+                "general": "Crush your foes before they see you coming"
+            }
+        },
+        "wingsOfDamnation": {
+            "name": "Wings of Damnation",
+            "description": {
+                "general": "\"Welcome to my reign of fire.\""
+            }
+        },
+        "doomseeker": {
+            "name": "Doomseeker",
+            "description": {
+                "general": "Leave wreck and ruin in your wake"
+            }
+        },
+        "theHellborn": {
+            "name": "The Hellborn",
+            "description": {
+                "general": "Raise hell wherever you go"
+            }
+        },
+        "dominus": {
+            "name": "Dominus",
+            "description": {
+                "general": "The seas bend to only one name"
+            }
+        },
+        "gildedWrit": {
+            "name": "Gilded Writ",
+            "description": {
+                "general": "\"My word is law, fool.\""
+            }
+        },
+        "scorchedSkies": {
+            "name": "Scorched Skies",
+            "description": {
+                "general": "Set the horizon afire"
+            }
+        },
+        "flametide": {
+            "name": "Flametide",
+            "description": {
+                "general": "\"Let the fire of your ambition dry the oceans, Captain.\""
+            }
+        },
+        "infernalSeal": {
+            "name": "Infernal Seal",
+            "description": {
+                "general": "\"Kneel... or burn.\""
+            }
+        },
+        "fiendsFinery": {
+            "name": "Fiend's Finery",
+            "description": {
+                "general": "Flaunt the colors of conquest"
+            }
+        },
+        "scorchboot": {
+            "name": "Scorchboot",
+            "description": {
+                "general": "Fit for crushing and burning"
+            }
+        },
+        "emperorsCut": {
+            "name": "Emperor's Cut",
+            "description": {
+                "general": "Tailored for the throne"
+            }
+        },
+        "crimsonCravat": {
+            "name": "Crimson Cravat",
+            "description": {
+                "general": "Always protect the jugular"
+            }
+        },
+        "emberbrim": {
+            "name": "Emberbrim",
+            "description": {
+                "general": "Let the world burn"
+            }
+        },
+        "devilsHoop": {
+            "name": "Devil's Hoop",
+            "description": {
+                "general": "\"This cycle of bloodshed has no beginning and no end.\""
+            }
+        },
+        "goldweaveGauntlets": {
+            "name": "Goldweave Gauntlets",
+            "description": {
+                "general": "Heavy is the hand that rules"
+            }
+        },
+        "imperialClasp": {
+            "name": "Imperial Clasp",
+            "description": {
+                "general": "\"Buckle under my will.\""
+            }
+        },
+        "sunlitFronds": {
+            "name": "Sunlit Fronds",
+            "description": {
+                "general": "Fortune sails with ye, Captain"
+            }
+        },
+        "scarredHusk": {
+            "name": "Scarred Husk",
+            "description": {
+                "general": "The sea marks its own"
+            }
+        },
+        "hellbreak": {
+            "name": "Hellbreak",
+            "description": {
+                "general": "This beast is loose and burning bright"
+            }
+        },
+        "dreadplate": {
+            "name": "Dreadplate",
+            "description": {
+                "general": "\"May yer foes shatter upon ye, Captain.\""
+            }
+        },
+        "peggyPaws": {
+            "name": "Peggy Paws",
+            "description": {
+                "general": "The meanest thing to clatter on these decks"
+            }
+        },
+        "fetterless": {
+            "name": "Fetterless",
+            "description": {
+                "general": "Fly no flag but your own"
+            }
+        },
+        "ironReprisal": {
+            "name": "Iron Reprisal",
+            "description": {
+                "general": "Break free and break 'em"
+            }
+        },
+        "summonedFury": {
+            "name": "Summoned Fury",
+            "description": {
+                "general": "You only fight when the spoils are worthwhile"
+            }
+        },
+        "tasteForPower": {
+            "name": "Taste for Power",
+            "description": {
+                "general": "You have tasted opulence and want nothing less"
+            }
+        },
+        "nightsMandate": {
+            "name": "Night's Mandate",
+            "description": {
+                "general": "They skulk in the shadows, and so do you"
+            }
+        },
+        "echoReaper": {
+            "name": "Echo Reaper",
+            "description": {
+                "general": "Their last words are but a hum in your thoughts"
+            }
+        },
+        "rageUnbound": {
+            "name": "Rage Unbound",
+            "description": {
+                "general": "\"Let yer demons play, Captain.\""
+            }
+        },
+        "hellsRoar": {
+            "name": "Hell's Roar",
+            "description": {
+                "general": "Hear it and pray"
+            }
+        },
+        "chainBreaker": {
+            "name": "Chain Breaker",
+            "description": {
+                "general": "Seize the most coveted fortune -- freedom"
+            }
+        },
+        "shacklesAfire": {
+            "name": "Shackles Afire",
+            "description": {
+                "general": "Melt every link to forge your destiny"
+            }
+        },
+        "devilsSpin": {
+            "name": "Devil's Spin",
+            "description": {
+                "general": "\"Wherever ye sail , I'll be waitin\""
+            }
+        },
+        "rustplate": {
+            "name": "Rustplate",
+            "description": {
+                "general": "Every scratch feeds your fury"
+            }
+        },
+        "wrathspun": {
+            "name": "Wrathspun",
+            "description": {
+                "general": "Like the winds, show no mercy"
+            }
+        },
+        "roguesShield": {
+            "name": "Rogue's Shield",
+            "description": {
+                "general": "\"Looks official, don't it?\""
+            }
+        },
+        "stolenLacquer": {
+            "name": "Stolen Lacquer",
+            "description": {
+                "general": "\"Can't make a fortune being honest, matey.\""
+            }
+        },
+        "gustsOFortune": {
+            "name": "Gusts O' Fortune",
+            "description": {
+                "general": "Fast enough to outsail the law"
+            }
+        },
+        "falseHerald": {
+            "name": "False Herald",
+            "description": {
+                "general": "\"Every flag tells a story. Doesn't have to be true.\""
+            }
+        },
+        "neptunesCurse": {
+            "name": "Neptune's Curse",
+            "description": {
+                "general": "Beware the wrath of the tideborn"
+            }
+        },
+        "theScarredTitan": {
+            "name": "The Scarred Titan",
+            "description": {
+                "general": "Each wound will be repaid a hundredfold"
+            }
+        },
+        "sunlitDeep": {
+            "name": "Sunlit Deep",
+            "description": {
+                "general": "Fair winds and fine fortunes await"
+            }
+        },
+        "gallant": {
+            "name": "Gallant",
+            "description": {
+                "general": "The seas echo with your laughter"
+            }
+        },
+        "seafoamStitch": {
+            "name": "Seafoam Stitch",
+            "description": {
+                "general": "At one with the ocean"
+            }
+        },
+        "saltblades": {
+            "name": "Saltblades",
+            "description": {
+                "general": "Sharpened by both brine and sun"
+            }
+        },
+        "eyeOfTheOcean": {
+            "name": "Eye of the Ocean",
+            "description": {
+                "general": "Every turn guided by the abyss itself"
+            }
+        },
+        "swashbuckle": {
+            "name": "Swashbuckle",
+            "description": {
+                "general": "\"The only thing keeping this rogue together.\""
+            }
+        },
+        "plunderbands": {
+            "name": "Plunderbands",
+            "description": {
+                "general": "\"Reel 'em in and sink 'em good.\""
+            }
+        },
+        "seafarersCharms": {
+            "name": "Seafarer's Charms",
+            "description": {
+                "general": "Won at sea and worn with pride"
+            }
+        },
+        "blazingFeathers": {
+            "name": "Blazing Feathers",
+            "description": {
+                "general": "Subtletly's for cowards"
+            }
+        },
+        "corsairsStrands": {
+            "name": "Corsair's Strands",
+            "description": {
+                "general": "A story behind every bead"
+            }
+        },
+        "loosePassage": {
+            "name": "Loose Passage",
+            "description": {
+                "general": "Freedom and swagger in equal measure"
+            }
+        },
+        "portscuffer": {
+            "name": "Portscuffer",
+            "description": {
+                "general": "Worn in. Never worn out."
+            }
+        },
+        "driftersCoat": {
+            "name": "Drifter's Coat",
+            "description": {
+                "general": "\"Borrowed\" from the finest tailer in the ocean"
+            }
+        },
+        "wavecurl": {
+            "name": "Wavecurl",
+            "description": {
+                "general": "\"Fortune's made one trinket at a time, mate.\""
+            }
+        },
+        "cinchOChains": {
+            "name": "Cinch O' Chains",
+            "description": {
+                "general": "\"Keeps me trousers up and me enemies nervous.\""
+            }
+        },
+        "spikewrap": {
+            "name": "Spikewrap",
+            "description": {
+                "general": "\"Wound tight enough to cut off feeling. Perfect.\""
+            }
+        },
+        "warpatch": {
+            "name": "Warpatch",
+            "description": {
+                "general": "\"Lost my eye, won the fight.\""
+            }
+        },
+        "ironKnuckles": {
+            "name": "Iron Knuckles",
+            "description": {
+                "general": "Great for knocking teeth out"
+            }
+        },
+        "hothead": {
+            "name": "Hothead",
+            "description": {
+                "general": "Keeps the rage in. Mostly."
+            }
+        },
+        "gildwings": {
+            "name": "Gildwings",
+            "description": {
+                "general": "\"Keep yer fortune close to yer chest, Captain.\""
+            }
+        },
+        "buckledown": {
+            "name": "Buckledown",
+            "description": {
+                "general": "Never know when you'll need spare steel to swing"
+            }
+        },
+        "skulltreader": {
+            "name": "Skulltreader",
+            "description": {
+                "general": "Smash first. Question never."
+            }
+        },
+        "studblazer": {
+            "name": "Studblazer",
+            "description": {
+                "general": "Dress for destruction"
             }
         }
     }
