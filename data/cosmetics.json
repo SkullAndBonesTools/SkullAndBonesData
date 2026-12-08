@@ -36076,7 +36076,7 @@
         "season": "trialsOfTheAbyss",
         "set": "dragonblood",
         "effect": "emissive",
-        "obtainable": [["ubisoftStore","ubisoftStoreSeasonalBoatload"]],
+        "obtainable": [["ubisoftStore","ubisoftStoreSeasonalBox"]],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
     },
