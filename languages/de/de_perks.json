@@ -3482,6 +3482,95 @@
                     "Deckungsstärken-Wiederherstellung wird um 25% erhöht"
                 ]
             }
+        },
+        "conductor": {
+            "name": "Conductor",
+            "description": {
+                "general": [
+                    "Increases the build-up rate of Vulnerable status by 40%, plus an additional 1% for every 1% of Electric Damage dealt"
+                ]
+            }
+        },
+        "conflagration": {
+            "name": "Conflagration",
+            "description": {
+                "general": [
+                    "Hits on a target's sails have a 25% chance of instantly applying Ablaze to the target. Hits to a weakpoint or the sails of a target that is Ablaze, deal 50% extra damage"
+                ]
+            }
+        },
+        "bailOut": {
+            "name": "Bail Out",
+            "description": {
+                "general": [
+                    "Only affects targets beyond 85m. Hitting at least 2 shots in one salvo removes Flooded status from the allied target. Successfully removing the Flooded status restores 300% of the repair amount as Hull Health to your own ship"
+                ]
+            }
+        },
+        "allyHoming": {
+            "name": "Ally Homing",
+            "description": {
+                "general": [
+                    "Projectiles home in on allied targets"
+                ]
+            }
+        },
+        "kingbreaker": {
+            "name": "Kingbreaker",
+            "description": {
+                "general": [
+                    "Hitting at least 2 torpedoes from 100m or more away has a 50% chance to trigger an Explosion on the target ship dealing 40% of the weapon's damage as Explosive Damage"
+                ]
+            }
+        },
+        "infernalMending": {
+            "name": "Infernal Mending",
+            "description": {
+                "general": [
+                    "12% of damage dealt from this weapon restores Hull Health. If the target is Ablaze, this increases to 35% of damage dealt"
+                ]
+            }
+        },
+        "conquerorsBallad": {
+            "name": "Conqueror's Ballad",
+            "description": {
+                "general": [
+                    "Killing an enemy target triggers a battle cry that applies Victoire on you and allies within 150m for the next 30s. While Victoire is active, the next instance of damage you deal, deals 40% more damage. Victoire can be stacked up to 3 times"
+                ]
+            }
+        },
+        "ironVisage": {
+            "name": "Iron Visage",
+            "description": {
+                "general": [
+                    "Gain a stack of Iron Visage on each hit received while Bracing, up to a total of 3 stacks. When releasing brace, apply the total Braced stacks of Iron Visage to self and allies within 150m for 45s. For Each stack of Iron Visage, ships gain increased Elemental resistances and Armor Rating by 5%. This effect has a 30s cooldown"
+                ]
+            }
+        },
+        "deathDealersTable": {
+            "description": {
+                "general": [
+                    "Consecutive Auxiliary hits to enemy targets increase the damage by the next hit by 10% up to 100%. Resets after reaching 100% or missing a shot. Has a cooldown of 15s",
+                    "Reduces Reload Time of Auxiliary Weapons by 10%"
+                ]
+            }
+        },
+        "guardiansKnell": {
+            "description": {
+                "general": [
+                    "While Shield is active, gain 5% increased Brace Strength and Armor Rating per second up to a maximum of 20%",
+                    "Increase Shield and Repair Amount received by and applied by 10%"
+                ]
+            }
+        },
+        "hippoNugget": {
+            "description": {
+                "general": [
+                    "Reduces Trim Crew Stamina Consumption when trimming sails by 20%",
+                    "Increases Stamina Regen by 30%",
+                    "-5% Reload Time"
+                ]
+            }
         }
     }
 }

@@ -2509,21 +2509,24 @@
             "name": "Teuling's Armor Chest",
             "description": {
                 "general": "Contains a random Smuggler Pass Armor.",
-                "1": "Contains a random Smuggler Pass Armor from Year 1."
+                "1": "Contains a random Smuggler Pass Armor from Year 1.",
+                "2": "Contains a random Smuggler Pass Armor from Year 2."
             }
         },
         "teulingsFurnitureChest": {
             "name": "Teuling's Furniture Chest",
             "description": {
                 "general": "Contains a random Smuggler Pass Furniture.",
-                "1": "Contains a random Smuggler Pass Furniture from Year 1."
+                "1": "Contains a random Smuggler Pass Furniture from Year 1.",
+                "2": "Contains a random Smuggler Pass Furniture from Year 2."
             }
         },
         "teulingsWeaponChest": {
             "name": "Teuling's Weapon Chest",
             "description": {
                 "general": "Contains a random Smuggler Pass Weapon.",
-                "1": "Contains a random Smuggler Pass Weapon from Year 1."
+                "1": "Contains a random ascended Smuggler Pass Weapon from Year 1.",
+                "2": "Contains a random ascended Smuggler Pass Weapon from Year 2."
             }
         },
         "jokaKubwaTreasureChest": {
@@ -3362,6 +3365,66 @@
             "name": "Black Flag Cosmetics Chest",
             "description": {
                 "general": "An opulent chest which may contain cosmetics that are part of the Jackdaw Set."
+            }
+        },
+        "thunderstrike": {
+            "name": "Thunderstrike",
+            "description": {
+                "general": "Every hit from this culverin builds Vulnerable status, leaving targets open to devastation from all sides. Don't just strike -- annihilate."
+            }
+        },
+        "skyBlazer": {
+            "name": "Sky Blazer",
+            "description": {
+                "general": "A long gun that targets enemy sails, growing deadlier as the flames take hold. Set the horizon on fire and watch the world burn."
+            }
+        },
+        "tidemender": {
+            "name": "Tidemender",
+            "description": {
+                "general": "A support torpedo that seeks out allied ships, removes their Flooded status and restores your own Hull Health in return. A true rising tide that lifts all ships."
+            }
+        },
+        "regicide": {
+            "name": "Regicide",
+            "description": {
+                "general": "A torpedo engineered to shatter large ships from afar. Crowns sink fastest, after all."
+            }
+        },
+        "soulReaverMortar": {
+            "name": "Soul Reaver",
+            "description": {
+                "general": "Start a fire that feeds you. A mortar that restores your Hull Health with every blazing hit."
+            }
+        },
+        "warAria": {
+            "name": "War Aria",
+            "description": {
+                "general": "Your foes' dying screams are a glorious chorus. Every enemy felled applies Victoire to you and nearby allies, charging the next strike with devastating force."
+            }
+        },
+        "sinewsOfSteel": {
+            "name": "Sinews of Steel",
+            "description": {
+                "general": "True iron only hardens under blows. Every hit absorbed while Bracing builds Iron Visage, primed to shield you and your allies when you need it most."
+            }
+        },
+        "deathDealersTable": {
+            "name": "Death Dealer's Table",
+            "description": {
+                "general": "A mastermind's workstation and their quest to perfect the Auxiliary weapon. This furniture increases the power of Auxiliary weapons while reducing their reload time."
+            }
+        },
+        "guardiansKnell": {
+            "name": "Guardian's Knell",
+            "description": {
+                "general": "A rallying flag, signaling the enemy's fall and allied victory. Even when their Guard is broken they shall stand stronger than ever."
+            }
+        },
+        "hippoNugget": {
+            "name": "Hippo Nugget",
+            "description": {
+                "general": "A crispy nugget expertly shaped into an adorable hippo. Almost too cute to eat... almost."
             }
         }
     }
