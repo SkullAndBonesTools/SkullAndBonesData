@@ -37301,5 +37301,79 @@
         "obtainable": "premiumPass",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "ashenHusk": {
+        "id": "ashenHusk",
+        "type": "hull",
+        "set": "theTormented",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropStartYear3Season3"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "clotweave": {
+        "id": "clotweave",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "theTormented",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropStartYear3Season3"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "jawrend": {
+        "id": "jawrend",
+        "type": "sailsEmblem",
+        "set": "theTormented",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropStartYear3Season3"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "agonysReach": {
+        "id": "agonysReach",
+        "type": "sailsPattern",
+        "set": "theTormented",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropStartYear3Season3"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "plunderoak": {
+        "id": "plunderoak",
+        "type": "hull",
+        "set": "kingOThieves",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropTheDeck"]],
+        "dateAdded": "2026-12-11",
+        "lastUpdated": "2026-12-11"
+    },
+    "murksilk": {
+        "id": "murksilk",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "kingOThieves",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropTheDeck"]],
+        "dateAdded": "2026-12-11",
+        "lastUpdated": "2026-12-11"
+    },
+    "fortunesFlair": {
+        "id": "fortunesFlair",
+        "type": "sailsPattern",
+        "set": "kingOThieves",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropTheDeck"]],
+        "dateAdded": "2026-12-11",
+        "lastUpdated": "2026-12-11"
+    },
+    "scoundrelsSigil": {
+        "id": "scoundrelsSigil",
+        "type": "sailsEmblem",
+        "set": "kingOThieves",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["twitchDrop","twitchDropTheDeck"]],
+        "dateAdded": "2026-12-11",
+        "lastUpdated": "2026-12-11"
     }
 }

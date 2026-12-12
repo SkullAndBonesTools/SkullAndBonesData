@@ -25433,6 +25433,54 @@
             "description": {
                 "general": "Dress for destruction"
             }
+        },
+        "ashenHusk": {
+            "name": "Ashen Husk",
+            "description": {
+                "general": "\"They  lit me pyre. I stole the timber.\""
+            }
+        },
+        "clotweave": {
+            "name": "Clotweave",
+            "description": {
+                "general": "Spilled blood blackens in the salt wind"
+            }
+        },
+        "jawrend": {
+            "name": "Jawrend",
+            "description": {
+                "general": "\"Tryin' to split me open? I'll swallow ye whole.\""
+            }
+        },
+        "agonysReach": {
+            "name": "Agony's Reach",
+            "description": {
+                "general": "Etched by endless despair"
+            }
+        },
+        "plunderoak": {
+            "name": "Plunderoak",
+            "description": {
+                "general": "The finest wood coin ne'er bought"
+            }
+        },
+        "murksilk": {
+            "name": "Murksilk",
+            "description": {
+                "general": "\"The bastards never see me comin.\""
+            }
+        },
+        "fortunesFlair": {
+            "name": "Fortune's Flair",
+            "description": {
+                "general": "Follow the winds to mountains of gold"
+            }
+        },
+        "scoundrelsSigil": {
+            "name": "Scoundrel's Sigil",
+            "description": {
+                "general": "\"Every king's a thief, matey.\""
+            }
         }
     }
 }

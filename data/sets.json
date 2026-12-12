@@ -2015,5 +2015,13 @@
     "unleashedDemonCaptain": {
         "id": "unleashedDemonCaptain",
         "type": "player"
+    },
+    "theTormented": {
+        "id": "theTormented",
+        "type": "ship"
+    },
+    "kingOThieves": {
+        "id": "kingOThieves",
+        "type": "ship"
     }
 }
