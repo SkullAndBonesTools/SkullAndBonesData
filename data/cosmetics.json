@@ -37375,5 +37375,13 @@
         "obtainable": [["twitchDrop","twitchDropTheDeck"]],
         "dateAdded": "2026-12-11",
         "lastUpdated": "2026-12-11"
+    },
+    "gildscale": {
+        "id": "gildscale",
+        "type": "demicannonWeaponSkin",
+        "season": "trialsOfTheAbyss",
+        "obtainable": [["ubisoftStoreSeasonalPack","ubisoftStoreSeasonalBoatload"]],
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }

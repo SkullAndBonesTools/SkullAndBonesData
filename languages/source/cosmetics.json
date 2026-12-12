@@ -25481,6 +25481,12 @@
             "description": {
                 "general": "\"Every king's a thief, matey.\""
             }
+        },
+        "gildscale": {
+            "name": "Gildscale",
+            "description": {
+                "general": "Protect your ship like a dragon's hoard"
+            }
         }
     }
 }
