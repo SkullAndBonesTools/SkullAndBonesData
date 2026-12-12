@@ -25487,6 +25487,30 @@
             "description": {
                 "general": "Protect your ship like a dragon's hoard"
             }
+        },
+        "deuxVisage": {
+            "name": "Deux Visage",
+            "description": {
+                "general": "One side sings as the other hunts..."
+            }
+        },
+        "phantomsilk": {
+            "name": "Phantomsilk",
+            "description": {
+                "general": "\"The stage is dark before the performance begins.\""
+            }
+        },
+        "lOmbre": {
+            "name": "L'Ombre",
+            "description": {
+                "general": "The deadliest surprises spring from the shadows"
+            }
+        },
+        "ghostlight": {
+            "name": "Ghostlight",
+            "description": {
+                "general": "\"Take a bow, Captain. The dead await you.\""
+            }
         }
     }
 }

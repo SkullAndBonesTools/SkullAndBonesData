@@ -37383,5 +37383,46 @@
         "obtainable": [["ubisoftStoreSeasonalPack","ubisoftStoreSeasonalBoatload"]],
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "deuxVisage": {
+        "id": "deuxVisage",
+        "type": "sailsEmblem",
+        "set": "deathMasque",
+        "faction": "chorusFleet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory1",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "phantomsilk": {
+        "id": "phantomsilk",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "deathMasque",
+        "faction": "chorusFleet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory4",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "lOmbre": {
+        "id": "lOmbre",
+        "type": "hull",
+        "set": "deathMasque",
+        "faction": "chorusFleet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory7",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "ghostlight": {
+        "id": "ghostlight",
+        "type": "hull",
+        "set": "deathMasque",
+        "faction": "chorusFleet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory11",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
     }
 }
