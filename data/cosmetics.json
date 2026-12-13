@@ -37417,9 +37417,50 @@
     },
     "ghostlight": {
         "id": "ghostlight",
-        "type": "hull",
+        "type": "sailsPattern",
         "set": "deathMasque",
         "faction": "chorusFleet",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory11",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "prideOfEmpires": {
+        "id": "prideOfEmpires",
+        "type": "sailsEmblem",
+        "set": "gildedFleur",
+        "faction": "dutchMerchantCompany",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory1",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "burnishedHorizon": {
+        "id": "burnishedHorizon",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "gildedFleur",
+        "faction": "dutchMerchantCompany",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory4",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "imperialCloak": {
+        "id": "imperialCloak",
+        "type": "hull",
+        "set": "gildedFleur",
+        "faction": "dutchMerchantCompany",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "repriseWarRewardWonTerritory7",
+        "dateAdded": "2026-12-08",
+        "lastUpdated": "2026-12-08"
+    },
+    "goldscroll": {
+        "id": "goldscroll",
+        "type": "sailsPattern",
+        "set": "gildedFleur",
+        "faction": "dutchMerchantCompany",
         "season": "trialsOfTheAbyss",
         "obtainable": "repriseWarRewardWonTerritory11",
         "dateAdded": "2026-12-08",

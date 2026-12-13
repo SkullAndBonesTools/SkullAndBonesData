@@ -25511,6 +25511,30 @@
             "description": {
                 "general": "\"Take a bow, Captain. The dead await you.\""
             }
+        },
+        "prideOfEmpires": {
+            "name": "Pride of Empires",
+            "description": {
+                "general": "A crest more fearsome than any cannon"
+            }
+        },
+        "burnishedHorizon": {
+            "name": "Burnished Horizon",
+            "description": {
+                "general": "Your path shines with fortune"
+            }
+        },
+        "imperialCloak": {
+            "name": "Imperial Cloak",
+            "description": {
+                "general": "Built from the spoils of a thousand isles"
+            }
+        },
+        "goldscroll": {
+            "name": "Goldscroll",
+            "description": {
+                "general": "Wealth writes its own laws"
+            }
         }
     }
 }
