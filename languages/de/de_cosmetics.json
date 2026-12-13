@@ -25433,6 +25433,108 @@
             "description": {
                 "general": "Dress for destruction"
             }
+        },
+        "ashenHusk": {
+            "name": "Ashen Husk",
+            "description": {
+                "general": "\"They  lit me pyre. I stole the timber.\""
+            }
+        },
+        "clotweave": {
+            "name": "Clotweave",
+            "description": {
+                "general": "Spilled blood blackens in the salt wind"
+            }
+        },
+        "jawrend": {
+            "name": "Jawrend",
+            "description": {
+                "general": "\"Tryin' to split me open? I'll swallow ye whole.\""
+            }
+        },
+        "agonysReach": {
+            "name": "Agony's Reach",
+            "description": {
+                "general": "Etched by endless despair"
+            }
+        },
+        "plunderoak": {
+            "name": "Plunderoak",
+            "description": {
+                "general": "The finest wood coin ne'er bought"
+            }
+        },
+        "murksilk": {
+            "name": "Murksilk",
+            "description": {
+                "general": "\"The bastards never see me comin.\""
+            }
+        },
+        "fortunesFlair": {
+            "name": "Fortune's Flair",
+            "description": {
+                "general": "Follow the winds to mountains of gold"
+            }
+        },
+        "scoundrelsSigil": {
+            "name": "Scoundrel's Sigil",
+            "description": {
+                "general": "\"Every king's a thief, matey.\""
+            }
+        },
+        "gildscale": {
+            "name": "Gildscale",
+            "description": {
+                "general": "Protect your ship like a dragon's hoard"
+            }
+        },
+        "deuxVisage": {
+            "name": "Deux Visage",
+            "description": {
+                "general": "One side sings as the other hunts..."
+            }
+        },
+        "phantomsilk": {
+            "name": "Phantomsilk",
+            "description": {
+                "general": "\"The stage is dark before the performance begins.\""
+            }
+        },
+        "lOmbre": {
+            "name": "L'Ombre",
+            "description": {
+                "general": "The deadliest surprises spring from the shadows"
+            }
+        },
+        "ghostlight": {
+            "name": "Ghostlight",
+            "description": {
+                "general": "\"Take a bow, Captain. The dead await you.\""
+            }
+        },
+        "prideOfEmpires": {
+            "name": "Pride of Empires",
+            "description": {
+                "general": "A crest more fearsome than any cannon"
+            }
+        },
+        "burnishedHorizon": {
+            "name": "Burnished Horizon",
+            "description": {
+                "general": "Your path shines with fortune"
+            }
+        },
+        "imperialCloak": {
+            "name": "Imperial Cloak",
+            "description": {
+                "general": "Built from the spoils of a thousand isles"
+            }
+        },
+        "goldscroll": {
+            "name": "Goldscroll",
+            "description": {
+                "general": "Wealth writes its own laws"
+            }
         }
     }
 }
