@@ -271,6 +271,11 @@
         "emberWarRewardWonTerritory4": "Belohnung für das Erobern von vier Gebieten im Glutkrieg mit der zugehörigen Fraktion",
         "emberWarRewardWonTerritory7": "Belohnung für das Erobern von sieben Gebieten im Glutkrieg mit der zugehörigen Fraktion",
         "emberWarRewardWonTerritory11": "Belohnung für das Erobern von elf Gebieten im Glutkrieg mit der zugehörigen Fraktion",
+        "repriseWarEffortReward": "Reward for contributing War Assets to the Reprise War",
+        "repriseWarRewardWonTerritory1": "Reward for winning one territory in the Reprise War with the aligned faction",
+        "repriseWarRewardWonTerritory4": "Reward for winning four territories in the Reprise War with the aligned faction",
+        "repriseWarRewardWonTerritory7": "Reward for winning seven territories in the Reprise War with the aligned faction",
+        "repriseWarRewardWonTerritory11": "Reward for winning eleven territories in the Reprise War with the aligned faction",
         "warEffortReward": "Reward for contributing War Assets to the seasons faction war",
         "twitchDropSpammals": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Spammals",
         "unboundReaperReward": "Erhalten beim Versenken des Ungebundenen Schnitters",
@@ -281,6 +286,7 @@
         "retributionWarWinReward": "Belohnung für den Sieg der Fraktion im Vergeltungskrieg",
         "dominionWarWinReward": "Belohnung für den Sieg der Fraktion im Vorherrschaftskrieg",
         "emberWarWinReward": "Belohnung für den Sieg der Fraktion im Glutkrieg",
+        "repriseWarWinReward": "Reward for that faction to win the Reprise War",
         "purchasableWithSilverLionsAtTheFoundingChest": "Ist/war mit Silberlöwen in der Gründungstruhe in Sainte Anne während des Ereignisses kaufbar",
         "rewardForCompleting8EventChallenges": "Belohnung für den Abschluss von 8 Herausforderungen während des Events",
         "williamBlackwoodStore": "Ist/war kaufbar in William Blackwoods Geschäft",
@@ -376,6 +382,7 @@
         "twitchDropPlatinumGodGames": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Platinum God Games",
         "twitchDropSupereloy77": "Zeitlich begrenzter Twitch-Drop während eines Livestreams von Supereloy77",
         "loversFestivalContestParticipationReward": "Reward for participating in the Lovers Festival Screenshot Contest",
-        "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store"
+        "premiumPassPurchaseReward": "Reward when purchasing the seasonal Premium Pass in the Ubisoft Ingame Store",
+        "twitchDropStartYear3Season3": "Twitch Drop at the start of Year 3 Season 3"
     }
 }
