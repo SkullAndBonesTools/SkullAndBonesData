@@ -2023,5 +2023,13 @@
     "kingOThieves": {
         "id": "kingOThieves",
         "type": "ship"
+    },
+    "deathMasque": {
+        "id": "deathMasque",
+        "type": "ship"
+    },
+    "gildedFleur": {
+        "id": "gildedFleur",
+        "type": "ship"
     }
 }
