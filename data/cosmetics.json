@@ -582,18 +582,14 @@
     "faraGarbs": {
         "id": "faraGarbs",
         "type": "crewLook",
-        "set": "fara",
-        "inofficial": "setPiece",
         "dateAdded": "2024-03-16",
-        "lastUpdated": "2026-06-20"
+        "lastUpdated": "2026-12-17"
     },
     "ungwanaGarbs": {
         "id": "ungwanaGarbs",
         "type": "crewLook",
-        "set": "ungwanaHunter",
-        "inofficial": "setPiece",
         "dateAdded": "2024-03-16",
-        "lastUpdated": "2026-06-20"
+        "lastUpdated": "2026-12-17"
     },
     "theSeasoned": {
         "id": "theSeasoned",
@@ -662,10 +658,8 @@
     "seaPeopleGarbs": {
         "id": "seaPeopleGarbs",
         "type": "crewLook",
-        "set": "seaPeoplesWays",
-        "inofficial": "setPiece",
         "dateAdded": "2024-03-16",
-        "lastUpdated": "2026-06-20"
+        "lastUpdated": "2026-12-17"
     },
     "theMarinierers": {
         "id": "theMarinierers",
@@ -11833,14 +11827,12 @@
         "id": "bloodOfCaliban",
         "type": "figureHead",
         "season": "chorusOfHavoc",
-        "set": "moonstruck",
         "worldEvent": "anguishFromTheAbyss",
         "bounty": "anguishFromTheAbyss",
         "effect": ["emissive","combatReactive"],
         "obtainable": "rodeMaangodinChest",
-        "inofficial": "setPiece",
         "dateAdded": "2024-06-08",
-        "lastUpdated": "2026-06-13"
+        "lastUpdated": "2026-12-17"
     },
     "lanunWaistband": {
         "id": "lanunWaistband",
@@ -12726,11 +12718,9 @@
     "vengefulRegalia": {
         "id": "vengefulRegalia",
         "type": "facialHair",
-        "set": "balladOfBloodyBones",
-        "inofficial": "setPiece",
         "obtainable": ["premiumEdition","ubisoftSupport"],
         "dateAdded": "2024-06-25",
-        "lastUpdated": "2026-06-22"
+        "lastUpdated": "2026-12-17"
     },
     "goldBearer": {
         "id": "goldBearer",
@@ -14944,15 +14934,13 @@
     "imperialDragons": {
         "id": "imperialDragons",
         "type": "crewLook",
-        "set": "shipOfDragons",
-        "inofficial": "setPiece",
         "season": "intoTheDragonsWake",
         "required": {
             "sovereigns": 200
         },
         "obtainable": "theHelmSeasonal",
         "dateAdded": "2024-08-22",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "skyTerror": {
         "id": "skyTerror",
@@ -14998,12 +14986,10 @@
     "medusaTouched": {
         "id": "medusaTouched",
         "type": "crewLook",
-        "set": "medusaScorned",
-        "inofficial": "setPiece",
         "season": "intoTheDragonsWake",
         "obtainable": "premiumPass",
         "dateAdded": "2024-08-22",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "firelight": {
         "id": "firelight",
@@ -17439,11 +17425,9 @@
     "kumihosSkulk": {
         "id": "kumihosSkulk",
         "type": "crewLook",
-        "set": "kumihoShip",
-        "inofficial": "setPiece",
         "obtainable": "ubisoftStore",
         "dateAdded": "2024-09-24",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "legendOfKumiho": {
         "id": "legendOfKumiho",
@@ -18245,11 +18229,9 @@
         "type": "crewLook",
         "season": "shadowsOfTheDeep",
         "event": "azureSolstice",
-        "set": "wintersBite",
-        "inofficial": "setPiece",
         "obtainable": ["ubisoftStore","ubisoftStoreRedeemableWithEventToken"],
         "dateAdded": "2024-12-03",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "hattersTrademark": {
         "id": "hattersTrademark",
@@ -18738,12 +18720,10 @@
     "rakshasasWarriors": {
         "id": "rakshasasWarriors",
         "type": "crewLook",
-        "set": "rakshasa",
-        "inofficial": "setPiece",
         "season": "shadowsOfTheDeep",
         "obtainable": "premiumPass",
         "dateAdded": "2024-11-19",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "dragonOfFortune": {
         "id": "dragonOfFortune",
@@ -19782,24 +19762,20 @@
     "nautilianRascals": {
         "id": "nautilianRascals",
         "type": "crewLook",
-        "set": "nautilian",
-        "inofficial": "setPiece",
         "obtainable": "ubisoftStore",
         "dateAdded": "2024-11-19",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "maharajasKnights": {
         "id": "maharajasKnights",
         "type": "crewLook",
         "season": "shadowsOfTheDeep",
-        "set": "maharajaShip",
-        "inofficial": "setPiece",
         "obtainable": "theHelmSeasonal",
         "required": {
             "sovereigns": 200
         },
         "dateAdded": "2024-11-19",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "treasuredForever": {
         "id": "treasuredForever",
@@ -22176,12 +22152,10 @@
     "sunkenSouls": {
         "id": "sunkenSouls",
         "type": "crewLook",
-        "set": "innerDepths",
-        "inofficial": "setPiece",
         "season": "ascentIntoChaos",
         "obtainable": "premiumPass",
         "dateAdded": "2025-04-15",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "theGloriousDead": {
         "id": "theGloriousDead",
@@ -24560,10 +24534,9 @@
         "id": "swornToHunt",
         "type": "armorSkin",
         "effect": "emissive",
-        "set": "inquisitorsCharge",
         "obtainable": "ubisoftStore",
         "dateAdded": "2025-07-15",
-        "lastUpdated": "2025-07-15"
+        "lastUpdated": "2026-12-17"
     },
     "theIronSeal": {
         "id": "theIronSeal",
@@ -25173,11 +25146,9 @@
     "sunkissedSeadogs": {
         "id": "sunkissedSeadogs",
         "type": "crewLook",
-        "set": "fortuneFounders",
-        "inofficial": "setPiece",
         "obtainable": [["ubisoftStoreSeasonalPack","ubisoftStoreSeasonalBoatload"]],
         "dateAdded": "2025-07-15",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "blindingMoves": {
         "id": "blindingMoves",
@@ -25725,12 +25696,10 @@
     "calypsosCurse": {
         "id": "calypsosCurse",
         "type": "crewLook",
-        "set": "drownedWitch",
-        "inofficial": "setPiece",
         "season": "oathsOfWar",
         "obtainable": "premiumPass",
         "dateAdded": "2025-08-05",
-        "lastUpdated": "2026-06-05"
+        "lastUpdated": "2026-12-17"
     },
     "heedDeath": {
         "id": "heedDeath",
@@ -29522,10 +29491,9 @@
     "emeraldFury": {
         "id": "emeraldFury",
         "type": "armorSkin",
-        "set": "wickedGreen",
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-02-10",
-        "lastUpdated": "2026-02-10"
+        "lastUpdated": "2026-12-17"
     },
     "inkClouds": {
         "id": "inkClouds",
@@ -33893,11 +33861,9 @@
         "id": "razorfinPlate",
         "type": "armorSkin",
         "season": "shatteredSeas",
-        "set": "burningBeast",
-        "inofficial": "setPiece",
         "obtainable": "ubisoftStore",
         "dateAdded": "2026-07-07",
-        "lastUpdated": "2026-07-07"
+        "lastUpdated": "2026-12-17"
     },
     "creedOfShadows": {
         "id": "creedOfShadows",
