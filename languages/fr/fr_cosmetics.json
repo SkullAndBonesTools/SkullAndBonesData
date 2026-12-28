@@ -25535,6 +25535,30 @@
             "description": {
                 "general": "Wealth writes its own laws"
             }
+        },
+        "frostbeard": {
+            "name": "Frostbeard",
+            "description": {
+                "general": "\"The cold comes for us all, mate.\""
+            }
+        },
+        "thornsOfIce": {
+            "name": "Thorns of Ice",
+            "description": {
+                "general": "Unleash a winter that bites like steel"
+            }
+        },
+        "coldburn": {
+            "name": "Coldburn",
+            "description": {
+                "general": "Master icy winds that scrape the skin"
+            }
+        },
+        "bitterAshwood": {
+            "name": "Bitter Ashwood",
+            "description": {
+                "general": "Thawed in the fires of burning bodies"
+            }
         }
     }
 }
