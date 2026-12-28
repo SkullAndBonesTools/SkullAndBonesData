@@ -22,7 +22,8 @@
         "swornToHunt": { "sets": ["inquisitorsCharge"] },
         "kingpinsHangover": { "sets": ["bootlegBill"] },
         "hollyHavoc": { "sets": ["merryDeadman"] },
-        "bluefireScourge": { "sets": ["cursedSteel"] }
+        "bluefireScourge": { "sets": ["cursedSteel"] },
+        "skimwing": { "cosmetics": ["courtingDeath"] }
     },
     "sets": {
         "reignOfFlame": { "sets": ["reignOfFlameCaptain"] },
