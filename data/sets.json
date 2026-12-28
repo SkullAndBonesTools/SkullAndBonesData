@@ -2031,5 +2031,9 @@
     "gildedFleur": {
         "id": "gildedFleur",
         "type": "ship"
+    },
+    "wintersWrath": {
+        "id": "wintersWrath",
+        "type": "ship"
     }
 }

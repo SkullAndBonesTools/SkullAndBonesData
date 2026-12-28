@@ -35869,9 +35869,9 @@
         "type": "firework",
         "season": "trialsOfTheAbyss",
         "event": "azureSolstice",
-        "obtainable": "premiumEventPass",
+        "obtainable": ["premiumEventPass","y3s3ChristmasGiveaway"],
         "dateAdded": "2026-12-08",
-        "lastUpdated": "2026-12-08"
+        "lastUpdated": "2026-12-22"
     },
     "winterfall": {
         "id": "winterfall",
@@ -37431,5 +37431,43 @@
         "obtainable": "repriseWarRewardWonTerritory11",
         "dateAdded": "2026-12-08",
         "lastUpdated": "2026-12-08"
+    },
+    "frostbeard": {
+        "id": "frostbeard",
+        "type": "sailsEmblem",
+        "effect": "animated",
+        "set": "wintersWrath",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "y3s3ChristmasGiveaway",
+        "dateAdded": "2026-12-22",
+        "lastUpdated": "2026-12-22"
+    },
+    "thornsOfIce": {
+        "id": "thornsOfIce",
+        "type": "sailsPattern",
+        "set": "wintersWrath",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "y3s3ChristmasGiveaway",
+        "dateAdded": "2026-12-22",
+        "lastUpdated": "2026-12-22"
+    },
+    "coldburn": {
+        "id": "coldburn",
+        "type": "sailsColor",
+        "effect": "emissive",
+        "set": "wintersWrath",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "y3s3ChristmasGiveaway",
+        "dateAdded": "2026-12-22",
+        "lastUpdated": "2026-12-22"
+    },
+    "bitterAshwood": {
+        "id": "bitterAshwood",
+        "type": "hull",
+        "set": "wintersWrath",
+        "season": "trialsOfTheAbyss",
+        "obtainable": "y3s3ChristmasGiveaway",
+        "dateAdded": "2026-12-22",
+        "lastUpdated": "2026-12-22"
     }
 }
