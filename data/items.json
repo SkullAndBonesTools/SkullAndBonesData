@@ -13836,7 +13836,7 @@
         "type": "consumable",
         "event": ["moonshineLarceny","requiemOfTheLost"],
         "worldEvent": "theManicMoonshinerFleet",
-        "obtainable": ["defeatingMoonshiners","hallowedGravestoneSaintAnne"],
+        "obtainable": ["defeatingMoonshiners","hallowedGravestoneSaintAnne","y3s3ChristmasGiveaway"],
         "value": 1,
         "weight": 10,
         "buffDuration": 20,
@@ -13844,7 +13844,7 @@
             "poseidonsBrew"
         ],
         "dateAdded": "2025-07-15",
-        "lastUpdated": "2025-07-29"
+        "lastUpdated": "2026-12-22"
     },
     "largeSilverChest": {
         "id": "largeSilverChest",
@@ -16846,8 +16846,9 @@
         "perks": [
             "cheese"
         ],
+        "obtainable": ["y3s3ChristmasGiveaway",["corruptCompagnieOfficerOutpost","outpostFortLouis"]],
         "dateAdded": "2026-08-18",
-        "lastUpdated": "2026-08-18"
+        "lastUpdated": "2026-12-22"
     },
     "infernalArtificersBench": {
         "id": "infernalArtificersBench",
@@ -17586,8 +17587,9 @@
         "perks": [
             "hippoNugget"
         ],
+        "obtainable": "y3s3ChristmasGiveaway",
         "dateAdded": "2026-12-08",
-        "lastUpdated": "2026-12-08"
+        "lastUpdated": "2026-12-22"
     },
     "teulingsArmorChest2": {
         "id": "teulingsArmorChest2",
